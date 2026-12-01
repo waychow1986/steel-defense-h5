@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原型 · 单人游戏中 · 钢铁防线</title>
+    <link rel="stylesheet" href="game.css" />
+    <link rel="stylesheet" href="proto.css" />
+  </head>
+  <body class="proto">
+    <aside class="proto-notes" aria-label="原型说明">
+      <p><span class="proto-badge">原型 · 第 1 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意。<span style="color:#c2185b">粉色虚线 / 批注</span>标出待定处。</p>
+      <h2>本画面：电脑 · 单人游戏中（与现在相同）</h2>
+      <ul><li>只有一辆金黄色玩家坦克；状态栏仍是“关卡 / 分数 / 生命 / 剩余敌人”。</li><li>按键不变：方向键 或 W/A/S/D 移动，空格开火。<b>可以直接在右侧按键试试</b>（只演示按键，墙不会被打碎）。</li><li>宽屏时右侧栏“怎么玩”与开始画面内容一致（已含双人按键说明）。</li><li>失败 / 通关画面与现在相同：本局分数 + 历史最高分（即单人历史最高分），不再单独画。</li></ul>
+      <p class="ac">对应验收：AC-2</p>
+      <h2>本画面的待定规则</h2>
+      <ul><li>本画面没有待定规则。</li></ul>
+      <a class="next" href="index.html">下一步：回到开始画面 ▸</a>
+      <h2>全部画面</h2>
+      <nav id="proto-nav" aria-label="原型画面"></nav>
+    </aside>
+    <div class="proto-viewport"><div id="app" class="app has-side" data-screen="playing">
+      <header class="app-header">
+        <h1 class="app-title">钢铁防线</h1>
+        <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
+      </header>
+      <section class="hud" id="hud" role="group" aria-label="战况">
+        <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">1</output></span>
+        <span class="hud-item"><span class="hud-label">分数</span><output id="hud-score" role="status" aria-label="分数">300</output></span>
+        <span class="hud-item"><span class="hud-label">生命</span><output id="hud-lives" role="status" aria-label="生命">3</output></span>
+        <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">8</output></span>
+      </section>
+      <main class="stage" id="stage">
+        <div class="board" id="board">
+          <canvas id="battlefield" role="img" aria-label="战场"></canvas>
+          
+          <p class="try-tip">原型示意：方向键 / W A S D 移动，空格开火</p>
+        </div>
+        
+      </main>
+      <aside class="side-panel" id="side-panel"><section class="how-to" aria-labelledby="how-to-title"><h2 id="how-to-title">怎么玩</h2>
+            <ul>
+              <li>电脑单人：方向键 或 W / A / S / D 移动，空格开火</li>
+              <li>电脑双人（两人共用一个键盘）：
+                <ul class="duo-keys">
+                  <li><span class="p-chip p1">1P</span> <span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span> 移动，<span class="key">空格</span> 开火</li>
+                  <li><span class="p-chip p2">2P</span> <span class="key">↑</span><span class="key">←</span><span class="key">↓</span><span class="key">→</span> 方向键移动，<span class="key">回车</span> 开火</li>
+                </ul>
+                两人各有 3 条生命；队友的子弹不会伤到自己；道具谁拾取谁生效；两人生命都用完或指挥所被击中即失败
+              </li>
+              <li>手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹</li>
+              <li>目标：消灭本关全部敌方坦克，同时保护底部的指挥所</li>
+              <li>砖墙可以打碎，钢墙打不穿，水面不能通过</li>
+              <li>声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。</li>
+            </ul></section></aside>
+      <div class="controls" id="controls">
+        <div class="dpad" role="group" aria-label="方向键">
+          <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="向上">▲</button>
+          <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="向左">◀</button>
+          <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="向右">▶</button>
+          <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="向下">▼</button>
+        </div>
+        <button type="button" class="fire-btn" id="fire-btn">开火</button>
+      </div>
+      
+    </div></div>
+    <script>window.SCENE = {"level": 1, "interactive": "single", "tanks": [{"kind": "p1", "x": 4.0625, "y": 9.0625, "dir": "up"}, {"kind": "normal", "x": 0.0625, "y": 1.0625, "dir": "down"}, {"kind": "fast", "x": 9.0625, "y": 3.0625, "dir": "left", "carrier": true}]};</script>
+    <script src="proto.js"></script>
+  </body>
+</html>

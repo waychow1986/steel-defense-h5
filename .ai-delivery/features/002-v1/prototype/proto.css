@@ -1,0 +1,340 @@
+/* 原型专用样式：原型说明栏、视窗外框，以及双人模式新增的界面元素。 */
+:root {
+  --c-page: #101418;
+  --c-panel: #1b2127;
+  --c-panel-edge: #2c353e;
+  --c-text: #e8e4d8;
+  --c-text-dim: #a9a493;
+  --c-accent: #f2b632;
+  --c-accent-text: #1a1406;
+  --c-focus: #7cc4ff;
+  --c-button: #2a333c;
+  --c-button-active: #4a3a14;
+  --c-fire: #a83a2a;
+  --c-overlay: rgba(10, 12, 14, 0.72);
+  --c-ground: #20262b;
+  --c-shadow: rgba(6, 8, 8, 0.92);
+  /* 双人：两名玩家的识别色（与坦克主色一致） */
+  --c-p1: #e2b93b;
+  --c-p2: #a57be8; /* 待定 R1 */
+  --c-tbd: #ff7aa8;
+}
+
+body.proto {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ---------- 原型说明栏（不属于游戏界面） ---------- */
+.proto-notes {
+  flex: 0 0 320px;
+  height: 100vh;
+  overflow-y: auto;
+  background: #f4f1e8;
+  color: #222;
+  font-size: 13px;
+  line-height: 1.55;
+  padding: 12px 14px 24px;
+  border-right: 3px dashed #c9b98a;
+}
+.proto-notes h2 {
+  font-size: 14px;
+  margin: 14px 0 6px;
+  color: #6b4d00;
+}
+.proto-notes .proto-badge {
+  display: inline-block;
+  font-size: 12px;
+  background: #6b4d00;
+  color: #fff;
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+.proto-notes ol,
+.proto-notes ul {
+  margin: 0;
+  padding-left: 1.3em;
+}
+.proto-notes a {
+  color: #0b5cad;
+}
+.proto-notes a[aria-current='page'] {
+  font-weight: 700;
+  color: #222;
+  text-decoration: none;
+}
+.proto-notes a[aria-current='page']::before {
+  content: '▶ ';
+}
+.proto-notes .group {
+  margin: 6px 0 2px;
+  color: #6b6040;
+  font-weight: 700;
+  list-style: none;
+  margin-left: -1.3em;
+}
+.proto-notes .next {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #0b5cad;
+  color: #fff;
+  text-decoration: none;
+}
+.tbd {
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #fff;
+  background: #c2185b;
+  border-radius: 3px;
+  padding: 0 4px;
+  margin-left: 4px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.proto-notes .ac {
+  color: #555;
+  font-size: 12px;
+}
+
+/* ---------- 原型视窗 ---------- */
+.proto-viewport {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100vh;
+  container-name: viewport;
+  container-type: inline-size;
+  position: relative;
+}
+.proto-viewport.phone-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0c0e;
+  container-type: normal;
+}
+.phone {
+  width: 390px;
+  height: min(820px, calc(100vh - 32px));
+  border: 10px solid #2b2b2b;
+  border-radius: 34px;
+  overflow: hidden;
+  box-shadow: 0 0 0 2px #444;
+  position: relative;
+}
+.phone-caption {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+}
+
+/* 画面上“待定”标记 */
+.tbd-mark {
+  outline: 2px dashed var(--c-tbd);
+  outline-offset: 3px;
+  position: relative;
+}
+.tbd-flag {
+  position: absolute;
+  z-index: 20;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+  background: #c2185b;
+  border-radius: 3px;
+  padding: 1px 5px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* ---------- 开始画面：模式选择（新增） ---------- */
+.mode-select {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 16px 0 8px;
+}
+.start-card .mode-select .primary-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  min-width: 150px;
+  line-height: 1.25;
+}
+.mode-btn small {
+  font-size: 12px;
+  font-weight: 400;
+  opacity: 0.85;
+}
+.primary-btn.secondary {
+  background: var(--c-button);
+  color: var(--c-text);
+  border: 2px solid var(--c-accent);
+}
+.high-scores {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 8px 0 0;
+}
+.high-scores p {
+  margin: 0;
+}
+.how-to .duo-keys {
+  list-style: none;
+  padding-left: 0;
+  margin: 2px 0 4px;
+}
+.key {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 5px;
+  margin: 0 1px;
+  border: 1px solid var(--c-panel-edge);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--c-button);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ---------- 双人状态栏（新增） ---------- */
+.hud.duo {
+  justify-content: space-between;
+  gap: 6px;
+}
+.hud-player {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--c-panel-edge);
+  white-space: nowrap;
+}
+.hud-player.p1 {
+  border-color: var(--c-p1);
+}
+.hud-player.p2 {
+  border-color: var(--c-p2);
+}
+.p-chip {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 0 6px;
+  border-radius: 4px;
+  color: #14181c;
+}
+.p-chip.p1 {
+  background: var(--c-p1);
+}
+.p-chip.p2 {
+  background: var(--c-p2);
+}
+.hud-player.is-out {
+  opacity: 0.6;
+  border-style: dashed;
+}
+.out-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ff9a8a;
+}
+.hud-flash output {
+  color: #fff;
+  background: #a83a2a;
+  border-radius: 3px;
+  padding: 0 3px;
+}
+.hud-gain output {
+  color: #14181c;
+  background: #9fd88a;
+  border-radius: 3px;
+  padding: 0 3px;
+}
+@container viewport (max-width: 760px) {
+  .hud.duo .hud-label.long {
+    display: none;
+  }
+  .hud.duo {
+    font-size: 14px;
+  }
+}
+
+/* ---------- 失败 / 通关：双人分数表（新增） ---------- */
+.score-table {
+  margin: 8px auto 10px;
+  border-collapse: collapse;
+  font-size: 16px;
+  min-width: 260px;
+}
+.score-table th,
+.score-table td {
+  padding: 4px 12px;
+  border-bottom: 1px solid var(--c-panel-edge);
+}
+.score-table th {
+  text-align: left;
+  font-weight: 400;
+  color: var(--c-text-dim);
+}
+.score-table td {
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.score-table tr.total th,
+.score-table tr.total td {
+  color: var(--c-accent);
+  font-size: 18px;
+  border-bottom: 0;
+}
+.overlay-card .sub {
+  color: var(--c-text-dim);
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+/* 关卡开场：出局提示（新增，待定） */
+.intro-note {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: #ffb4a8;
+}
+
+/* 原型示意：按键试玩 */
+.try-tip {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: #bbb;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2px 8px;
+  border-radius: 4px;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.proto-notes .nav-list {
+  list-style: none;
+  padding-left: 1.3em;
+}
+a.primary-btn {
+  text-decoration: none;
+}

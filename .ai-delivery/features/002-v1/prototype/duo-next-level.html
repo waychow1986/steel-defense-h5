@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原型 · 下一关开场（1P 已出局） · 钢铁防线</title>
+    <link rel="stylesheet" href="game.css" />
+    <link rel="stylesheet" href="proto.css" />
+  </head>
+  <body class="proto">
+    <aside class="proto-notes" aria-label="原型说明">
+      <p><span class="proto-badge">原型 · 第 1 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意。<span style="color:#c2185b">粉色虚线 / 批注</span>标出待定处。</p>
+      <h2>本画面：双人 · 过关后进入第 2 关（1P 已出局）</h2>
+      <ul><li>过关画面与单人相同（“第 1 关 过关”）。</li><li>第 2 关开场：两人各自的得分、剩余生命、火力升级带入；生命已用完的 1P <b>不出现坦克、不能操作</b>，只有 2P 上场（带着火力升级）。</li><li>开场卡片多一行提示“1P 生命已用完，本关由 2P 继续”。<span class="tbd">待定 R4</span></li><li>两人都还有生命时，开场卡片没有这一行，两辆坦克都在出生点。</li></ul>
+      <p class="ac">对应验收：AC-11</p>
+      <h2>本画面的待定规则</h2>
+      <ul><li>R4 下一关开场卡片提示出局玩家（推荐加一行），还是不提示、只看状态栏。</li><li>R2（同上）状态栏出局显示。</li></ul>
+      <a class="next" href="duo-gameover.html">下一步：2P 也被击毁 → 失败 ▸</a>
+      <h2>全部画面</h2>
+      <nav id="proto-nav" aria-label="原型画面"></nav>
+    </aside>
+    <div class="proto-viewport"><div id="app" class="app" data-screen="levelIntro">
+      <header class="app-header">
+        <h1 class="app-title">钢铁防线</h1>
+        <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
+      </header>
+      <section class="hud duo" id="hud" role="group" aria-label="战况">
+        <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">2</output></span>
+        <span class="hud-player p1 is-out tbd-mark" role="group" aria-label="1P"><span class="p-chip p1">1P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="1P 生命">0</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="1P 得分">1800</output></span><span class="out-tag">出局</span><span class="tbd-flag" style="top:-14px;right:-6px">待定 R2</span></span>
+        <span class="hud-player p2" role="group" aria-label="2P"><span class="p-chip p2">2P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="2P 生命">1</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="2P 得分">2600</output></span></span>
+        <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">12</output></span>
+      </section>
+      <main class="stage" id="stage">
+        <div class="board" id="board">
+          <canvas id="battlefield" role="img" aria-label="战场"></canvas>
+          
+          
+        </div>
+        <div class="overlay is-visible" id="overlay-intro" role="dialog" aria-label="关卡开场">
+          <div class="overlay-card">
+            <p class="overlay-big" id="intro-level">第 2 关</p>
+            <p id="intro-enemies">敌人 12 辆</p>
+            <p class="intro-note tbd-mark" style="position:relative"><span class="tbd-flag" style="top:-14px;right:-8px">待定 R4</span><span class="p-chip p1">1P</span> 生命已用完，本关由 <span class="p-chip p2">2P</span> 继续</p>
+          </div>
+        </div>
+      </main>
+      <aside class="side-panel" id="side-panel"></aside>
+      <div class="controls" id="controls">
+        <div class="dpad" role="group" aria-label="方向键">
+          <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="向上">▲</button>
+          <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="向左">◀</button>
+          <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="向右">▶</button>
+          <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="向下">▼</button>
+        </div>
+        <button type="button" class="fire-btn" id="fire-btn">开火</button>
+      </div>
+      
+    </div></div>
+    <script>window.SCENE = {"level": 2, "tanks": [{"kind": "p2", "x": 8.0625, "y": 12.0625, "dir": "up", "upgraded": true}], "curtain": true, "notes": [{"x": 4.5, "y": 12.5, "r": 0.6, "text": "1P 出生点空着", "lx": 0.3, "ly": 10.7}]};</script>
+    <script src="proto.js"></script>
+  </body>
+</html>

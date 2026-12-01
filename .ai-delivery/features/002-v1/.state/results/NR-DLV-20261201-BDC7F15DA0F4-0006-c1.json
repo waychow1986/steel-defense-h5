@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "stepId": "prototype",
+  "result": "continue",
+  "reply": "第 1 轮原型已完成。入口是 prototype/index.html，用浏览器直接打开即可。左侧米色栏是说明和全部画面的导航（共 12 个画面），右侧是做完后的样子；粉色虚线框和“待定 Rn”标出需要您决定的地方。\n\n本轮做了什么：\n- 电脑开始画面：“开始游戏”换成“单人游戏”“双人游戏”两个按钮；单人、双人历史最高分分开显示；“怎么玩”写明 1P 用 W/A/S/D + 空格，2P 用方向键 + 回车。\n- 双人游戏画面：两辆坦克分别在指挥所两侧出生；状态栏显示“关卡 ｜ 1P 生命 得分 ｜ 2P 生命 得分 ｜ 剩余敌人”。“游戏中”画面可以直接按键试：一人只动自己的坦克，子弹打中队友后消失，队友不受影响。\n- 关键状态各有一页：道具谁拾取谁生效、被击中只扣自己的生命并重生、一人生命用完后另一人继续、下一关出局者不再上场、失败和全部通关画面（1P 得分、2P 得分、两人合计、双人历史最高分）。\n- 单人模式和手机上的画面与现在相同，手机上没有双人选择。\n\n请回答下面 7 个待定问题。每题都给了推荐答案，回复“全部按推荐”即可，也可以逐条另选：\nR1 2P 坦克的颜色。推荐：紫色。备选：A 亮绿色（和灰绿色的普通敌人比较接近）；B 白色/银色。\nR2 生命用完的玩家在状态栏怎么显示。推荐：保留这一栏，生命显示 0，加“出局”二字并变暗，得分保留。备选：A 整栏隐藏；B 只显示生命 0，不加字也不变暗。\nR3 道具提示要不要写出是谁拾取的。推荐：双人模式下显示“1P 护盾”“2P 火力升级”，单人不变。备选：和单人一样，只显示“护盾”“火力升级”。\nR4 下一关开场时，要不要提示有人已出局。推荐：开场卡片加一行“1P 生命已用完，本关由 2P 继续”。备选：不提示，只看状态栏。\nR5 开始画面怎么选模式。推荐：两个按钮，点哪个就直接开始哪种模式。备选：先选模式（默认单人），再按“开始游戏”。\nR6 历史最高分和双人说明显示在哪里。推荐：电脑开始画面并排显示单人、双人两个历史最高分；手机开始画面和现在一样，只显示“历史最高分”（单人），也不出现双人按键说明。备选：手机上也显示双人历史最高分和双人按键说明。\nR7 小键盘上的回车键算不算 2P 开火。推荐：主键盘和小键盘的回车都算。备选：只有主键盘回车算。",
+  "summary": "第 1 轮双人模式界面原型（12 个画面，可点击，可按键试操作）已完成，还有 7 条规则待产品负责人决定。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/prototype/index.html",
+    ".ai-delivery/features/002-v1/prototype/single-playing.html",
+    ".ai-delivery/features/002-v1/prototype/duo-intro.html",
+    ".ai-delivery/features/002-v1/prototype/duo-playing.html",
+    ".ai-delivery/features/002-v1/prototype/duo-powerup.html",
+    ".ai-delivery/features/002-v1/prototype/duo-hit.html",
+    ".ai-delivery/features/002-v1/prototype/duo-one-out.html",
+    ".ai-delivery/features/002-v1/prototype/duo-next-level.html",
+    ".ai-delivery/features/002-v1/prototype/duo-gameover.html",
+    ".ai-delivery/features/002-v1/prototype/duo-victory.html",
+    ".ai-delivery/features/002-v1/prototype/mobile-start.html",
+    ".ai-delivery/features/002-v1/prototype/mobile-playing.html",
+    ".ai-delivery/features/002-v1/prototype/game.css",
+    ".ai-delivery/features/002-v1/prototype/proto.css",
+    ".ai-delivery/features/002-v1/prototype/proto.js",
+    ".ai-delivery/features/002-v1/prototype/ROUNDS.md"
+  ],
+  "prototype": {
+    "entry": "prototype/index.html",
+    "round": 1,
+    "commitSha": null,
+    "newRules": [
+      "R1 2P 坦克主色：紫色（与 1P 金黄、普通敌人灰绿、快速敌人青蓝、重甲敌人暗红都明显不同）",
+      "R2 状态栏中已出局玩家的显示：该玩家一栏保留，生命显示 0，加“出局”字样并变暗，得分保留",
+      "R3 道具提示写明拾取者：双人模式下显示“1P 护盾”“2P 火力升级”（单人模式不变）",
+      "R4 下一关开场卡片提示出局玩家：有玩家已出局时多一行“1P 生命已用完，本关由 2P 继续”",
+      "R5 开始画面的模式选择方式：两个按钮“单人游戏”“双人游戏”，点哪个直接开始哪种模式",
+      "R6 历史最高分与说明的显示位置：电脑开始画面并排显示单人、双人历史最高分；手机开始画面只显示“历史最高分”（单人），也不显示双人按键说明",
+      "R7 小键盘回车：主键盘回车和小键盘回车都算 2P 开火"
+    ]
+  }
+}

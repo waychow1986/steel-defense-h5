@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原型 · 双人第 1 关开场 · 钢铁防线</title>
+    <link rel="stylesheet" href="game.css" />
+    <link rel="stylesheet" href="proto.css" />
+  </head>
+  <body class="proto">
+    <aside class="proto-notes" aria-label="原型说明">
+      <p><span class="proto-badge">原型 · 第 1 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意。<span style="color:#c2185b">粉色虚线 / 批注</span>标出待定处。</p>
+      <h2>本画面：双人 · 第 1 关开场</h2>
+      <ul><li>地图下方同时出现两辆玩家坦克：<b>1P 金黄色</b>在指挥所左边（第 12 行第 4 列），<b>2P</b> 在指挥所右边对称位置（第 12 行第 8 列）。</li><li>2P 主色用<b>紫色</b>：与 1P 金黄、普通敌人灰绿、快速敌人青蓝、重甲敌人暗红都明显不同。<span class="tbd">待定 R1</span></li><li>状态栏换成双人样式：关卡 ｜ 1P 生命、得分 ｜ 2P 生命、得分 ｜ 剩余敌人；1P、2P 标签用各自坦克颜色。</li><li>开场时间、幕布等与单人相同。</li></ul>
+      <p class="ac">对应验收：AC-4、AC-5、AC-10</p>
+      <h2>本画面的待定规则</h2>
+      <ul><li>R1 2P 坦克主色用紫色。</li></ul>
+      <a class="next" href="duo-playing.html">下一步：开场结束，进入游戏 ▸</a>
+      <h2>全部画面</h2>
+      <nav id="proto-nav" aria-label="原型画面"></nav>
+    </aside>
+    <div class="proto-viewport"><div id="app" class="app" data-screen="levelIntro">
+      <header class="app-header">
+        <h1 class="app-title">钢铁防线</h1>
+        <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
+      </header>
+      <section class="hud duo" id="hud" role="group" aria-label="战况">
+        <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">1</output></span>
+        <span class="hud-player p1" role="group" aria-label="1P"><span class="p-chip p1">1P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="1P 生命">3</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="1P 得分">0</output></span></span>
+        <span class="hud-player p2" role="group" aria-label="2P"><span class="p-chip p2">2P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="2P 生命">3</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="2P 得分">0</output></span></span>
+        <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">10</output></span>
+      </section>
+      <main class="stage" id="stage">
+        <div class="board" id="board">
+          <canvas id="battlefield" role="img" aria-label="战场"></canvas>
+          
+          
+        </div>
+        <div class="overlay is-visible" id="overlay-intro" role="dialog" aria-label="关卡开场">
+          <div class="overlay-card">
+            <p class="overlay-big" id="intro-level">第 1 关</p>
+            <p id="intro-enemies">敌人 10 辆</p>
+          </div>
+        </div>
+      </main>
+      <aside class="side-panel" id="side-panel"></aside>
+      <div class="controls" id="controls">
+        <div class="dpad" role="group" aria-label="方向键">
+          <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="向上">▲</button>
+          <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="向左">◀</button>
+          <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="向右">▶</button>
+          <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="向下">▼</button>
+        </div>
+        <button type="button" class="fire-btn" id="fire-btn">开火</button>
+      </div>
+      
+    </div></div>
+    <script>window.SCENE = {"level": 1, "tanks": [{"kind": "p1", "x": 4.0625, "y": 12.0625, "dir": "up"}, {"kind": "p2", "x": 8.0625, "y": 12.0625, "dir": "up"}], "notes": [{"x": 4.5, "y": 12.5, "r": 0.6, "text": "1P 出生点", "lx": 0.3, "ly": 10.6}, {"x": 8.5, "y": 12.5, "r": 0.6, "text": "2P 出生点\n颜色待定 R1", "lx": 9.6, "ly": 10.3}]};</script>
+    <script src="proto.js"></script>
+  </body>
+</html>
