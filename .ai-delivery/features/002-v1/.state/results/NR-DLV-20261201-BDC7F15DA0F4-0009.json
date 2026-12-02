@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "spec",
+  "result": "done",
+  "summary": "写出双人同屏合作的产品规格：32 条功能需求（含原型第 2 轮已定规则 R1–R7 与人的答案 Q1–Q4）、AC-1～AC-14 覆盖对照、10 个观感检查点、11 条假设与范围外边界，无待决产品问题。",
+  "asks": [],
+  "outputs": [".ai-delivery/features/002-v1/spec.md"]
+}
