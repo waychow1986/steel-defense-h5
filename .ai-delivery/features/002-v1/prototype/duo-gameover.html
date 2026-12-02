@@ -9,13 +9,13 @@
   </head>
   <body class="proto">
     <aside class="proto-notes" aria-label="原型说明">
-      <p><span class="proto-badge">原型 · 第 1 轮</span> 钢铁防线 · 双人同屏合作</p>
-      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意。<span style="color:#c2185b">粉色虚线 / 批注</span>标出待定处。</p>
+      <p><span class="proto-badge">原型 · 第 2 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意，画布上的<span style="color:#c2185b">粉色批注</span>也只是说明。第 1 轮的 7 条待定规则已在第 2 轮按推荐确定（见 ROUNDS.md）。</p>
       <h2>本画面：双人 · 失败画面</h2>
       <ul><li>两种情况判失败：两人生命都用完；指挥所被子弹击中（与现在相同，立即判负）。判定后 1200ms 出现失败画面。</li><li>分别显示 1P 得分、2P 得分、两人合计，以及<b>双人历史最高分</b>（按两人合计比较、与单人分开保存）。</li><li>本例：指挥所被击中（画面上指挥所已被摧毁）。合计 5,400 超过了原来的双人最高分，所以最高分显示为 5400；下次打开页面开始画面也显示 5400。单人历史最高分不变。</li><li>点“返回开始画面”回到开始画面，重新选模式。</li></ul>
       <p class="ac">对应验收：AC-8、AC-13</p>
-      <h2>本画面的待定规则</h2>
-      <ul><li>本画面没有待定规则。</li></ul>
+      <h2>本画面涉及的规则决定</h2>
+      <ul><li>无。</li></ul>
       <a class="next" href="index.html">下一步：返回开始画面 ▸</a>
       <h2>全部画面</h2>
       <nav id="proto-nav" aria-label="原型画面"></nav>
@@ -27,7 +27,7 @@
       </header>
       <section class="hud duo" id="hud" role="group" aria-label="战况">
         <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">3</output></span>
-        <span class="hud-player p1 is-out tbd-mark" role="group" aria-label="1P"><span class="p-chip p1">1P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="1P 生命">0</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="1P 得分">3200</output></span><span class="out-tag">出局</span><span class="tbd-flag" style="top:-14px;right:-6px">待定 R2</span></span>
+        <span class="hud-player p1 is-out" role="group" aria-label="1P"><span class="p-chip p1">1P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="1P 生命">0</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="1P 得分">3200</output></span><span class="out-tag">出局</span></span>
         <span class="hud-player p2" role="group" aria-label="2P"><span class="p-chip p2">2P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="2P 生命">1</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="2P 得分">2200</output></span></span>
         <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">9</output></span>
       </section>

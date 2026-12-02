@@ -9,13 +9,13 @@
   </head>
   <body class="proto">
     <aside class="proto-notes" aria-label="原型说明">
-      <p><span class="proto-badge">原型 · 第 1 轮</span> 钢铁防线 · 双人同屏合作</p>
-      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意。<span style="color:#c2185b">粉色虚线 / 批注</span>标出待定处。</p>
+      <p><span class="proto-badge">原型 · 第 2 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意，画布上的<span style="color:#c2185b">粉色批注</span>也只是说明。第 1 轮的 7 条待定规则已在第 2 轮按推荐确定（见 ROUNDS.md）。</p>
       <h2>本画面：双人 · 道具谁拾取谁生效</h2>
-      <ul><li>1P 刚拾取<b>护盾</b>：只有 1P 坦克有蓝色护盾圈；2P 没有护盾，被击中照常掉生命。</li><li>2P 早先拾取了<b>火力升级</b>：只有 2P 的炮管变粗、子弹更快、可同时 2 发；1P 开火不变。</li><li>画面上方的道具提示写明是谁拾取的：“1P 护盾”“2P 火力升级”。<span class="tbd">待定 R3</span></li></ul>
+      <ul><li>1P 刚拾取<b>护盾</b>：只有 1P 坦克有蓝色护盾圈；2P 没有护盾，被击中照常掉生命。</li><li>2P 早先拾取了<b>火力升级</b>：只有 2P 的炮管变粗、子弹更快、可同时 2 发；1P 开火不变。</li><li>画面上方的道具提示写明是谁拾取的：“1P 护盾”“2P 火力升级”。<span class="decided">已定 R3</span></li></ul>
       <p class="ac">对应验收：AC-9</p>
-      <h2>本画面的待定规则</h2>
-      <ul><li>R3 道具提示文字前加拾取者（“1P 护盾”）。</li></ul>
+      <h2>本画面涉及的规则决定</h2>
+      <ul><li>R3 双人模式下道具提示写明拾取者（“1P 护盾”“2P 火力升级”），单人不变。<span class="decided">已定：按推荐（第 2 轮）</span></li></ul>
       <a class="next" href="duo-hit.html">下一步：2P 被敌人击中 ▸</a>
       <h2>全部画面</h2>
       <nav id="proto-nav" aria-label="原型画面"></nav>
@@ -34,7 +34,7 @@
       <main class="stage" id="stage">
         <div class="board" id="board">
           <canvas id="battlefield" role="img" aria-label="战场"></canvas>
-          <p class="powerup-hint" id="powerup-hint" role="status" aria-label="道具提示"><span class="tbd-mark" style="background:rgba(0,0,0,.55);padding:2px 10px;border-radius:4px"><span style="color:#e2b93b">1P</span> 护盾 <span class="tbd" style="font-size:11px">待定 R3</span></span></p>
+          <p class="powerup-hint" id="powerup-hint" role="status" aria-label="道具提示"><span style="background:rgba(0,0,0,.55);padding:2px 10px;border-radius:4px"><span style="color:#e2b93b">1P</span> 护盾</span></p>
           
         </div>
         

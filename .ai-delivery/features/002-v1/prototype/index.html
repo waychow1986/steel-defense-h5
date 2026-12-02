@@ -9,13 +9,13 @@
   </head>
   <body class="proto">
     <aside class="proto-notes" aria-label="原型说明">
-      <p><span class="proto-badge">原型 · 第 1 轮</span> 钢铁防线 · 双人同屏合作</p>
-      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意。<span style="color:#c2185b">粉色虚线 / 批注</span>标出待定处。</p>
+      <p><span class="proto-badge">原型 · 第 2 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意，画布上的<span style="color:#c2185b">粉色批注</span>也只是说明。第 1 轮的 7 条待定规则已在第 2 轮按推荐确定（见 ROUNDS.md）。</p>
       <h2>本画面：电脑开始画面（选单人 / 双人）</h2>
-      <ul><li>原来的“开始游戏”按钮换成两个按钮：<b>单人游戏</b>、<b>双人游戏</b>，点哪个就直接开始哪种模式。<span class="tbd">待定 R5</span></li><li>单人历史最高分与双人历史最高分分开显示。<span class="tbd">待定 R6</span></li><li>“怎么玩”补充双人按键：1P 用 W/A/S/D + 空格，2P 用方向键 + 回车；并写明双人的几条规则（都来自意图）。</li><li>“返回开始画面”后不记住上次选的模式，两个按钮总是都在（意图假设）。</li><li>键盘也能操作：Tab 选中按钮，回车 / 空格确认（与现有按钮相同）。</li></ul>
+      <ul><li>原来的“开始游戏”按钮换成两个按钮：<b>单人游戏</b>、<b>双人游戏</b>，点哪个就直接开始哪种模式。<span class="decided">已定 R5</span></li><li>单人历史最高分与双人历史最高分分开显示。<span class="decided">已定 R6</span></li><li>“怎么玩”补充双人按键：1P 用 W/A/S/D + 空格，2P 用方向键 + 回车；并写明双人的几条规则（都来自意图）。</li><li>“返回开始画面”后不记住上次选的模式，两个按钮总是都在（意图假设）。</li><li>键盘也能操作：Tab 选中按钮，回车 / 空格确认（与现有按钮相同）。</li></ul>
       <p class="ac">对应验收：AC-1、AC-13（分开显示）、AC-14</p>
-      <h2>本画面的待定规则</h2>
-      <ul><li>R5 开始画面用两个按钮直接开始（推荐），还是先选模式再按“开始游戏”。</li><li>R6 两个历史最高分在电脑开始画面并排显示，名称“单人历史最高分”“双人历史最高分”。</li></ul>
+      <h2>本画面涉及的规则决定</h2>
+      <ul><li>R5 开始画面用两个按钮，点哪个直接开始哪种模式。<span class="decided">已定：按推荐（第 2 轮）</span></li><li>R6 电脑开始画面并排显示单人、双人历史最高分；手机开始画面只显示单人“历史最高分”，不显示双人按键说明。<span class="decided">已定：按推荐（第 2 轮）</span></li></ul>
       <a class="next" href="duo-intro.html">下一步：点“双人游戏” ▸</a>
       <h2>全部画面</h2>
       <nav id="proto-nav" aria-label="原型画面"></nav>
@@ -70,13 +70,13 @@
               <li>声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。</li>
             </ul>
           </section>
-          <div class="mode-select tbd-mark" role="group" aria-label="选择模式">
-            <span class="tbd-flag" style="top:-12px;right:0">待定 R5</span>
+          <div class="mode-select" role="group" aria-label="选择模式">
+            
             <a class="primary-btn mode-btn" id="start-single-btn" href="single-playing.html">单人游戏<small>1 名玩家</small></a>
             <a class="primary-btn mode-btn secondary" id="start-duo-btn" href="duo-intro.html">双人游戏<small>2 名玩家 · 同一键盘</small></a>
           </div>
-          <div class="high-scores tbd-mark">
-            <span class="tbd-flag" style="top:-12px;right:0">待定 R6</span>
+          <div class="high-scores">
+            
             <p>单人历史最高分 <output role="status" aria-label="单人历史最高分" id="start-high">12300</output></p>
             <p>双人历史最高分 <output role="status" aria-label="双人历史最高分" id="start-high-duo">25800</output></p>
           </div>

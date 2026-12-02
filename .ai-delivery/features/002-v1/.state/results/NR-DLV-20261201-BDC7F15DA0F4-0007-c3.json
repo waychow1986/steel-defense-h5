@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "stepId": "prototype",
+  "result": "continue",
+  "reply": "第 2 轮原型已更新。入口仍是 prototype/index.html，用浏览器直接打开即可。\n\n按您“全部按推荐”的回复，第 1 轮的 7 条规则都已确定，画面内容不变：\n- R1 2P 坦克是紫色。\n- R2 生命用完的玩家在状态栏保留一栏，生命显示 0，加“出局”二字并变暗，得分保留。\n- R3 双人模式下道具提示写明拾取者，例如“1P 护盾”。\n- R4 有人已出局时，下一关开场卡片加一行提示。\n- R5 开始画面用“单人游戏”“双人游戏”两个按钮直接开始。\n- R6 电脑开始画面分开显示单人、双人两个历史最高分；手机开始画面和现在一样。\n- R7 主键盘和小键盘的回车都算 2P 开火。\n\n本轮改动：去掉了画面上的粉色“待定”标记；左侧说明栏每条规则改标“已定：按推荐（第 2 轮）”；第 2 轮记录已追加到 ROUNDS.md。\n\n现在没有待定规则了。请您看过后批准原型；如果还有要改的地方，直接告诉我。",
+  "summary": "第 2 轮：7 条规则按产品负责人“全部按推荐”定为已定，去掉画面上的待定标记，没有待定规则，等待批准。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/prototype/index.html",
+    ".ai-delivery/features/002-v1/prototype/single-playing.html",
+    ".ai-delivery/features/002-v1/prototype/duo-intro.html",
+    ".ai-delivery/features/002-v1/prototype/duo-playing.html",
+    ".ai-delivery/features/002-v1/prototype/duo-powerup.html",
+    ".ai-delivery/features/002-v1/prototype/duo-hit.html",
+    ".ai-delivery/features/002-v1/prototype/duo-one-out.html",
+    ".ai-delivery/features/002-v1/prototype/duo-next-level.html",
+    ".ai-delivery/features/002-v1/prototype/duo-gameover.html",
+    ".ai-delivery/features/002-v1/prototype/duo-victory.html",
+    ".ai-delivery/features/002-v1/prototype/mobile-start.html",
+    ".ai-delivery/features/002-v1/prototype/mobile-playing.html",
+    ".ai-delivery/features/002-v1/prototype/proto.css",
+    ".ai-delivery/features/002-v1/prototype/proto.js",
+    ".ai-delivery/features/002-v1/prototype/ROUNDS.md"
+  ],
+  "prototype": {
+    "entry": "prototype/index.html",
+    "round": 2,
+    "commitSha": null,
+    "newRules": []
+  }
+}

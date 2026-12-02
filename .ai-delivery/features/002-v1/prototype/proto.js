@@ -21,7 +21,7 @@
     { href: 'mobile-start.html', title: '手机开始画面' },
     { href: 'mobile-playing.html', title: '手机单人游戏中' },
     { group: '原型记录' },
-    { href: 'ROUNDS.md', title: '每轮修改与待定规则（ROUNDS.md）' },
+    { href: 'ROUNDS.md', title: '每轮修改与规则决定（ROUNDS.md）' },
   ];
 
   function renderNav() {
@@ -97,7 +97,7 @@
   };
   var TANK = {
     p1: { main: '#e2b93b', light: '#f6d873', dark: '#8f6d12' },
-    p2: { main: '#a57be8', light: '#cdb2f6', dark: '#5a3a94' }, // 待定 R1
+    p2: { main: '#a57be8', light: '#cdb2f6', dark: '#5a3a94' }, // R1 已定：紫色
     normal: { main: '#8a9a7b', light: '#b4c3a4', dark: '#4d5a42' },
     fast: { main: '#5fb7c9', light: '#9ae0ee', dark: '#2b6875' },
     heavy: { main: '#b04a4a', light: '#d98080', dark: '#5f2323' },
@@ -410,7 +410,7 @@
     duo: {
       KeyW: ['p1', 'up'], KeyS: ['p1', 'down'], KeyA: ['p1', 'left'], KeyD: ['p1', 'right'], Space: ['p1', 'fire'],
       ArrowUp: ['p2', 'up'], ArrowDown: ['p2', 'down'], ArrowLeft: ['p2', 'left'], ArrowRight: ['p2', 'right'],
-      Enter: ['p2', 'fire'], NumpadEnter: ['p2', 'fire'], // NumpadEnter：待定 R7
+      Enter: ['p2', 'fire'], NumpadEnter: ['p2', 'fire'], // R7 已定：小键盘回车也算
     },
     single: {
       KeyW: ['p1', 'up'], KeyS: ['p1', 'down'], KeyA: ['p1', 'left'], KeyD: ['p1', 'right'],
