@@ -1,0 +1,186 @@
+{
+  "start": {
+    "enemies": 0,
+    "lives": [
+      3,
+      3
+    ]
+  },
+  "hitAtFrame": 8,
+  "lastFrames": [
+    {
+      "f": 3,
+      "enemies": 0,
+      "bullets": [
+        [
+          "player",
+          1,
+          5.35,
+          12.5
+        ]
+      ],
+      "base": false,
+      "screen": "playing"
+    },
+    {
+      "f": 4,
+      "enemies": 0,
+      "bullets": [
+        [
+          "player",
+          1,
+          5.5,
+          12.5
+        ]
+      ],
+      "base": false,
+      "screen": "playing"
+    },
+    {
+      "f": 5,
+      "enemies": 0,
+      "bullets": [
+        [
+          "player",
+          1,
+          5.5,
+          12.5
+        ]
+      ],
+      "base": false,
+      "screen": "playing"
+    },
+    {
+      "f": 6,
+      "enemies": 0,
+      "bullets": [
+        [
+          "player",
+          1,
+          5.65,
+          12.5
+        ]
+      ],
+      "base": false,
+      "screen": "playing"
+    },
+    {
+      "f": 7,
+      "enemies": 0,
+      "bullets": [
+        [
+          "player",
+          1,
+          5.8,
+          12.5
+        ]
+      ],
+      "base": false,
+      "screen": "playing"
+    },
+    {
+      "f": 8,
+      "enemies": 0,
+      "bullets": [],
+      "base": true,
+      "screen": "playing"
+    }
+  ],
+  "livesAtHit": [
+    3,
+    3
+  ],
+  "p2BeforeAfterArrowUp": [
+    {
+      "x": 8.0625,
+      "y": 12.0625,
+      "dir": "up",
+      "moving": false,
+      "shieldMs": 0,
+      "firepower": 0,
+      "maxBullets": 1,
+      "speed": 3,
+      "recoilMs": 0,
+      "treadPhase": 0,
+      "id": 2
+    },
+    {
+      "x": 8.0625,
+      "y": 12.0625,
+      "dir": "up",
+      "moving": false,
+      "shieldMs": 0,
+      "firepower": 0,
+      "maxBullets": 1,
+      "speed": 3,
+      "recoilMs": 0,
+      "treadPhase": 0,
+      "id": 2
+    }
+  ],
+  "screensAfterHit": [
+    [
+      100,
+      "playing"
+    ],
+    [
+      200,
+      "playing"
+    ],
+    [
+      300,
+      "playing"
+    ],
+    [
+      400,
+      "playing"
+    ],
+    [
+      500,
+      "playing"
+    ],
+    [
+      600,
+      "playing"
+    ],
+    [
+      700,
+      "playing"
+    ],
+    [
+      800,
+      "playing"
+    ],
+    [
+      900,
+      "playing"
+    ],
+    [
+      1000,
+      "gameOver"
+    ],
+    [
+      1100,
+      "gameOver"
+    ],
+    [
+      1200,
+      "gameOver"
+    ],
+    [
+      1300,
+      "gameOver"
+    ],
+    [
+      1400,
+      "gameOver"
+    ],
+    [
+      1500,
+      "gameOver"
+    ]
+  ],
+  "dialog": [
+    "失败 双人模式 1P 得分 0 2P 得分 0 两人合计 0 双人历史最高分 0 返回开始画面"
+  ]
+}

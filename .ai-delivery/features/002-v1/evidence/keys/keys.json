@@ -1,0 +1,719 @@
+{
+  "duo": [
+    {
+      "step": "start",
+      "screen": "playing",
+      "pos": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 12.063,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 12.063,
+          "dir": "up",
+          "moving": false
+        }
+      ]
+    },
+    {
+      "step": "hold W+Space+ArrowUp+Enter 100ms",
+      "pos": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.762,
+          "dir": "up",
+          "moving": true
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.762,
+          "dir": "up",
+          "moving": true
+        }
+      ],
+      "bullets": [
+        {
+          "ownerSlot": 1,
+          "x": 4.5,
+          "y": 11.112500000000008,
+          "dir": "up"
+        },
+        {
+          "ownerSlot": 2,
+          "x": 8.5,
+          "y": 11.112500000000008,
+          "dir": "up"
+        }
+      ],
+      "inputs": [
+        {
+          "direction": "up",
+          "fire": true,
+          "lastResponseMs": 14
+        },
+        {
+          "direction": "up",
+          "fire": true,
+          "lastResponseMs": 14
+        }
+      ]
+    },
+    {
+      "step": "hold +150ms",
+      "pos": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": true
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": true
+        }
+      ]
+    },
+    {
+      "key": "KeyA",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 3.463,
+          "y": 11.063,
+          "dir": "left",
+          "moving": true
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": true,
+        "p2": false
+      }
+    },
+    {
+      "key": "KeyD",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 3.463,
+          "y": 11.063,
+          "dir": "left",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.063,
+          "dir": "right",
+          "moving": true
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": true,
+        "p2": false
+      }
+    },
+    {
+      "key": "KeyS",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.063,
+          "dir": "right",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.713,
+          "dir": "down",
+          "moving": true
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": true,
+        "p2": false
+      }
+    },
+    {
+      "key": "KeyW",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.713,
+          "dir": "down",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": true
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": true,
+        "p2": false
+      }
+    },
+    {
+      "key": "ArrowRight",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.312,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.663,
+          "y": 11.063,
+          "dir": "right",
+          "moving": true
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": false,
+        "p2": true
+      }
+    },
+    {
+      "key": "ArrowLeft",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.663,
+          "y": 11.063,
+          "dir": "right",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.063,
+          "dir": "left",
+          "moving": true
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": false,
+        "p2": true
+      }
+    },
+    {
+      "key": "ArrowDown",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.063,
+          "dir": "left",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.613,
+          "dir": "down",
+          "moving": true
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": false,
+        "p2": true
+      }
+    },
+    {
+      "key": "ArrowUp",
+      "label": "move",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.613,
+          "dir": "down",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": true
+        }
+      ],
+      "newBullets": [],
+      "changed": {
+        "p1": false,
+        "p2": true
+      }
+    },
+    {
+      "key": "Space",
+      "label": "fire",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [
+        {
+          "ownerSlot": 1,
+          "dir": "up",
+          "x": 4.5,
+          "y": 10.81
+        }
+      ],
+      "changed": {
+        "p1": false,
+        "p2": false
+      }
+    },
+    {
+      "key": "Enter",
+      "label": "fire",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [
+        {
+          "ownerSlot": 2,
+          "dir": "up",
+          "x": 8.5,
+          "y": 10.71
+        }
+      ],
+      "changed": {
+        "p1": false,
+        "p2": false
+      }
+    },
+    {
+      "key": "NumpadEnter",
+      "label": "fire",
+      "before": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "during": [
+        {
+          "slot": 1,
+          "x": 4.063,
+          "y": 11.113,
+          "dir": "up",
+          "moving": false
+        },
+        {
+          "slot": 2,
+          "x": 8.063,
+          "y": 11.012,
+          "dir": "up",
+          "moving": false
+        }
+      ],
+      "newBullets": [
+        {
+          "ownerSlot": 2,
+          "dir": "up",
+          "x": 8.5,
+          "y": 10.71
+        }
+      ],
+      "changed": {
+        "p1": false,
+        "p2": false
+      }
+    }
+  ],
+  "single": [
+    {
+      "key": "ArrowUp",
+      "before": {
+        "x": 4.063,
+        "y": 12.063,
+        "dir": "up"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.462,
+        "dir": "up"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "KeyS",
+      "before": {
+        "x": 4.063,
+        "y": 11.462,
+        "dir": "up"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 12.063,
+        "dir": "down"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "KeyW",
+      "before": {
+        "x": 4.063,
+        "y": 12.063,
+        "dir": "down"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.462,
+        "dir": "up"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "ArrowLeft",
+      "before": {
+        "x": 4.063,
+        "y": 11.462,
+        "dir": "up"
+      },
+      "during": {
+        "x": 3.463,
+        "y": 11.563,
+        "dir": "left"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "KeyD",
+      "before": {
+        "x": 3.463,
+        "y": 11.563,
+        "dir": "left"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "KeyA",
+      "before": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "during": {
+        "x": 3.463,
+        "y": 11.563,
+        "dir": "left"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "ArrowRight",
+      "before": {
+        "x": 3.463,
+        "y": 11.563,
+        "dir": "left"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "Space",
+      "before": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "newBullets": [
+        {
+          "owner": "player",
+          "ownerSlot": 1,
+          "dir": "right"
+        }
+      ],
+      "players": 1
+    },
+    {
+      "key": "Enter",
+      "before": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "newBullets": [],
+      "players": 1
+    },
+    {
+      "key": "NumpadEnter",
+      "before": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "during": {
+        "x": 4.063,
+        "y": 11.563,
+        "dir": "right"
+      },
+      "newBullets": [],
+      "players": 1
+    }
+  ],
+  "hudDuo": "关卡\n1\n1P\n生命\n3\n得分\n0\n2P\n生命\n3\n得分\n0\n剩余敌人\n10"
+}

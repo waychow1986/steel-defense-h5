@@ -1,0 +1,513 @@
+[
+  {
+    "step": "after both up",
+    "p": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.063,
+          "y": 10,
+          "dir": "up",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 8.063,
+          "y": 10,
+          "dir": "up",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ]
+  },
+  {
+    "step": "P2 left",
+    "p": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.063,
+          "y": 10,
+          "dir": "up",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 6.913,
+          "y": 10.063,
+          "dir": "left",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ]
+  },
+  {
+    "step": "P1 tap D to face right",
+    "p": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.162,
+          "y": 10.063,
+          "dir": "right",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 6.913,
+          "y": 10.063,
+          "dir": "left",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ]
+  },
+  {
+    "step": "1P fires right at 2P",
+    "before": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.162,
+          "y": 10.063,
+          "dir": "right",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 6.913,
+          "y": 10.063,
+          "dir": "left",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ],
+    "track": [
+      {
+        "f": 0,
+        "bullets": [
+          [
+            5.34,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 1,
+        "bullets": [
+          [
+            5.49,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 2,
+        "bullets": [
+          [
+            5.64,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 3,
+        "bullets": [
+          [
+            5.79,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 4,
+        "bullets": [
+          [
+            5.94,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 5,
+        "bullets": [
+          [
+            5.94,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 6,
+        "bullets": [
+          [
+            6.09,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 7,
+        "bullets": [
+          [
+            6.24,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 8,
+        "bullets": [
+          [
+            6.54,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 9,
+        "bullets": [
+          [
+            6.69,
+            10.5
+          ]
+        ],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      },
+      {
+        "f": 10,
+        "bullets": [],
+        "p2": [
+          6.912500000000003,
+          10.0625
+        ],
+        "p2lives": 3
+      }
+    ],
+    "after": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.162,
+          "y": 10.063,
+          "dir": "right",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 6.913,
+          "y": 10.063,
+          "dir": "left",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ],
+    "effects": {
+      "particles": 0,
+      "shakeMs": 0,
+      "muzzleFlashes": 0,
+      "hitSparks": 0,
+      "explosions": 0,
+      "pickupAnims": 0,
+      "trails": 0
+    }
+  },
+  {
+    "step": "2P fire+move after being hit",
+    "newBullets2": 1,
+    "moveFrom": {
+      "x": 6.913,
+      "y": 10.063,
+      "dir": "left",
+      "shieldMs": 0,
+      "firepower": 0
+    },
+    "moveTo": {
+      "x": 7.563,
+      "y": 10.063,
+      "dir": "right",
+      "shieldMs": 0,
+      "firepower": 0
+    }
+  },
+  {
+    "step": "2P fires left at 1P",
+    "before": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.162,
+          "y": 10.063,
+          "dir": "right",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 7.013,
+          "y": 10.063,
+          "dir": "left",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ],
+    "track": [
+      {
+        "f": 0,
+        "bullets": [
+          [
+            6.71,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 1,
+        "bullets": [
+          [
+            6.56,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 2,
+        "bullets": [
+          [
+            6.41,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 3,
+        "bullets": [
+          [
+            6.26,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 4,
+        "bullets": [
+          [
+            6.11,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 5,
+        "bullets": [
+          [
+            5.96,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 6,
+        "bullets": [
+          [
+            5.81,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 7,
+        "bullets": [
+          [
+            5.66,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 8,
+        "bullets": [
+          [
+            5.51,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 9,
+        "bullets": [
+          [
+            5.36,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 10,
+        "bullets": [
+          [
+            5.21,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 11,
+        "bullets": [
+          [
+            5.21,
+            10.5,
+            "left"
+          ]
+        ]
+      },
+      {
+        "f": 12,
+        "bullets": []
+      }
+    ],
+    "after": [
+      {
+        "slot": 1,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 4.162,
+          "y": 10.063,
+          "dir": "right",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      },
+      {
+        "slot": 2,
+        "lives": 3,
+        "score": 0,
+        "tank": {
+          "x": 7.013,
+          "y": 10.063,
+          "dir": "left",
+          "shieldMs": 0,
+          "firepower": 0
+        }
+      }
+    ]
+  },
+  {
+    "step": "1P moves after being hit",
+    "to": {
+      "x": 4.063,
+      "y": 10,
+      "dir": "up",
+      "shieldMs": 0,
+      "firepower": 0
+    }
+  }
+]

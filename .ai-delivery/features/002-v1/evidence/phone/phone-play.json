@@ -1,0 +1,90 @@
+{
+  "afterStart": {
+    "mode": "single",
+    "screen": "playing",
+    "players": 1,
+    "player": {
+      "x": 4.0625,
+      "y": 12.0625,
+      "dir": "up",
+      "moving": false,
+      "shieldMs": 0,
+      "firepower": 0,
+      "maxBullets": 1,
+      "speed": 3,
+      "recoilMs": 0,
+      "treadPhase": 0
+    },
+    "hud": "钢铁防线\n静音"
+  },
+  "hudText": [
+    [
+      "hud-level",
+      "1",
+      true
+    ],
+    [
+      "hud-score",
+      "0",
+      true
+    ],
+    [
+      "hud-lives",
+      "3",
+      true
+    ],
+    [
+      "hud-p1-lives",
+      "3",
+      false
+    ],
+    [
+      "hud-p2-lives",
+      "3",
+      false
+    ],
+    [
+      "hud-enemies",
+      "10",
+      true
+    ]
+  ],
+  "dirs": [
+    "up",
+    "left",
+    "right",
+    "down"
+  ],
+  "move": {
+    "before": [
+      4.0625,
+      12.0625,
+      "up"
+    ],
+    "holding": [
+      4.0625,
+      10.262499999999974,
+      "up",
+      true
+    ],
+    "released": [
+      4.0625,
+      10.01249999999997,
+      false
+    ]
+  },
+  "fire": {
+    "playerBullets": [
+      {
+        "id": 3,
+        "owner": "player",
+        "ownerSlot": 1,
+        "x": 4.5,
+        "y": 9.712499999999974,
+        "dir": "up",
+        "speed": 9
+      }
+    ]
+  },
+  "scrollW": 390
+}

@@ -1,0 +1,3 @@
+duo-run-17 mismatch(HUD vs state, every 50ms step)= 0 | score events 24 increments [100, 200, 300] | life events 4 | anomalies []
+duo-oneout-run mismatch(HUD vs state, every 50ms step)= 0 | score events 18 increments [100, 200, 300] | life events 6 | anomalies []
+run-s2 mismatch(HUD vs state, every 50ms step)= 0 | score events 25 increments [100, 200, 300] | life events 3 | anomalies []
