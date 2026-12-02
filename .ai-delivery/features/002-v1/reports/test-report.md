@@ -1,5 +1,7 @@
 # 独立测试报告：双人同屏合作（002-v1）
 
+> 第 2 轮（recheck，basis=affected）只重验 AC-13、LF-009，结论见文末“第 2 轮重验”；其余条目沿用第 1 轮结论，下文第 1 轮记录原样保留。
+
 - 测试环境：`AIDH_SERVICE_WEB_URL`（https://cand-bdc7f15da0f4.eastus2.cloudapp.azure.com），候选提交 `53480dbc2045b153aae3b1543eae6624b93d1f14`。
 - 本轮：第 1 轮（recheck 无指定条目），判定全部 14 条验收标准（AC-1～AC-14）与 10 个观感检查点（LF-001～LF-010）。
 - 方式：Playwright 1.65.1 驱动 Chromium，临时脚本放在仓库外（`/tmp/vt`）。电脑用普通上下文（`pointer: fine`），桌面宽度 1440×900；手机用 390×844、`isMobile`、`hasTouch`（`pointer: coarse`）。
@@ -147,7 +149,7 @@
 - 对照原型 `single-playing.html`：状态栏“关卡 1 / 分数 300 / 生命 2 / 剩余敌人 8”，画布上只有一辆金黄色玩家坦克，右侧“怎么玩”与开始画面一致（含双人按键说明，符合规格 A-011）。
 - 证据：`evidence/single-run-8/004-hint.png`、`evidence/keys/single-after-key-tests.png`
 
-### AC-13 结束画面分数、双人历史最高分保存且与单人分开 —— 无法验证（测试缺口：只差“全部通关”画面）
+### AC-13 结束画面分数、双人历史最高分保存且与单人分开 —— 第 1 轮：无法验证（测试缺口：只差“全部通关”画面）；第 2 轮已改判达标，见文末
 - 预期：失败或全部通关画面显示“双人模式”、1P 得分、2P 得分、两人合计（=1P+2P）、双人历史最高分；合计超过纪录时更新并在重开页面后保留；单人历史最高分不变；开始画面分开显示。
 - 已验并符合（失败画面一侧全部符合）：
   - 新纪录（预置双人 100、单人 777，`?seed=31`）：失败画面“失败 双人模式 1P 得分 100 2P 得分 300 两人合计 400 双人历史最高分 400”；`localStorage` 双人键 400、单人键仍 777；点“返回开始画面”后两个按钮都在，显示单人 777、双人 400；关闭页面、在同一浏览器上下文重新打开，开始画面仍为单人 777、双人 400；再点“双人游戏”，两人得分 0、生命 3、第 1 关（不记住上一局）。
@@ -158,7 +160,7 @@
 - 无法验证的部分：**双人“全部通关”画面**。测试环境没有造数入口（编码计划 TD-208，D-1 按推荐不加），要看到全部通关画面只能实际打完 5 关。本次用脚本实际游玩74 局双人（多种策略、多种种子），最好到第 4 关，没有一局通关，因此没看到双人全部通关画面上的四项与双人历史最高分。编码计划 RK-6、D-1 已预见这种情况并约定“验不了的标为 test-gap”，开发者集成测试 IT-D11 覆盖“双人失败或通关画面”。请产品负责人在验收时确认是否接受。
 - 证据：`evidence/endgame/A-new-record-0-start-before.png`、`evidence/endgame/A-new-record-1-gameover.png`、`evidence/endgame/A-new-record-2-back-to-start.png`、`evidence/endgame/A-new-record-3-reopened.png`、`evidence/endgame/B-below-record-1-gameover.png`、`evidence/endgame/B-below-record-3-reopened.png`、`evidence/endgame/C-invalid-0-start-before.png`、`evidence/endgame/endgame.json`、`evidence/duo-oneout-run/025-end-gameOver.png`、`evidence/run-s2/027-end-gameOver.png`、`evidence/victory-attempts.txt`
 
-### LF-009 双人失败 / 全部通关画面 —— 无法验证（测试缺口：只差“全部通关”画面）
+### LF-009 双人失败 / 全部通关画面 —— 第 1 轮：无法验证（测试缺口：只差“全部通关”画面）；第 2 轮已改判达标，见文末
 - 已验并符合（失败画面）：对照原型 `duo-gameover.html`，标题“失败”，下方“双人模式”，逐行“1P 得分”“2P 得分”“两人合计”（强调色）及数值、“双人历史最高分 N”，最下方“返回开始画面”按钮；数值列右对齐。双人历史最高分为 7 位数（9999999）时在 1440、1024、390 宽度下各行仍对齐、不换行，无横向滚动。
 - 无法验证的部分：全部通关画面（标题“全部通关”）。原因同 AC-13：没有造数入口，实际游玩 74 局未能通关。
 - 证据：`evidence/endgame/A-new-record-1-gameover.png`、`evidence/layout/1440-duo-gameover.png`、`evidence/layout/1024-duo-gameover.png`、`evidence/layout/390-duo-gameover.png`、`evidence/layout/layout.json`、`evidence/victory-attempts.txt`
@@ -178,7 +180,7 @@
   - E2E-D3 双人结束与纪录（1P 打掉指挥所 → 双人失败画面四项，重开后双人最高分保留、单人不变）：`npm ci --no-audit --no-fund && E2E_BASE_URL="$AIDH_SERVICE_WEB_URL" npx playwright test -c playwright.e2e.config.ts tests/e2e/duo-end-and-record.spec.ts`
 - 冒烟用例更新：实现报告写明项目还没有冒烟集，本次没有更新，也没有要去掉的用例。
 
-## 汇总
+## 汇总（第 1 轮）
 
 | 结论 | 条目 |
 |---|---|
@@ -196,8 +198,48 @@
 - 实际对局：每 50ms 在同一次页面求值中读取 `window.steelDefense.snapshot()` 与状态栏文字，按简单策略（追击并对齐敌人开火、拾取道具；或某一名玩家不开火、只往前冲以造出出局）按键；每个事件（得分、失去生命、出局、拾取、换画面、提示变化）记入 `log.json` 并截图（截图文件名以事件命名，编号为发生顺序）。各对局目录下的 `console.txt` 是逐事件的运行输出。
 - 预置数据只用约定允许的两个 `localStorage` 键，每个场景使用独立浏览器上下文，结束后丢弃。
 
+
+
+## 第 2 轮重验（recheck basis=affected）
+
+- 测试环境：同一地址，候选提交 `d88746894633fa997d17aa5939c01dcfb201a548`，镜像 `web@sha256:30327ff3…`。
+- 触发：AI 评审 finding 指出实现报告缺“双人全部通关画面”截图（LF-009，AC-13 的通关一侧）。实现报告“评审补充”写明本次只补截图与报告，代码与测试没动。
+- 重验范围与理由：只有 AC-13、LF-009 涉及双人结束（通关）画面，受这条 finding 影响；第 1 轮这两条正好因为看不到通关画面判为无法验证。所以本轮只重验 AC-13、LF-009。其余 22 条与通关画面无关、代码也没改，沿用第 1 轮结论。
+- 做法：测试环境仍然没有造数入口，继续实际游玩。改用“确定性回放”：同一种子、同一虚拟时钟下游戏可完全复现（同样的输入两次得到相同快照）。脚本每 50ms 记录按键，有人失去生命或指挥所被毁时，就开新的上下文从头回放到出事前几秒，换走法继续。`?seed=8` 打通 5 关后，在一个新页面中按记录的按键一次回放到底，取得下面的证据。没有改任何游戏数据，只用了可测性约定允许的 `?seed=`、`page.clock`、只读快照与预置两个最高分键。复现步骤见 `evidence/victory/steps.md`。
+
+### AC-13 结束画面分数、双人历史最高分保存且与单人分开 —— 达标（第 2 轮）
+- 预期：预置双人最高分 100、单人 777；全部通关时两人得分 a、b，画面显示“全部通关”“双人模式”、1P 得分 a、2P 得分 b、两人合计 a+b、双人历史最高分 max(100, a+b)；`localStorage` 双人键变为 a+b、单人键仍 777；返回开始画面并重新打开页面后，开始画面分开显示单人 777、双人 a+b。
+- 看到：第 5 关过关时 1P 5300、2P 6700（`victory.json` 的 `levels`，第 1～4 关过关时两人得分与生命原样带入下一关）。全部通关画面文字为“全部通关 双人模式 1P 得分 5300 2P 得分 6700 两人合计 12000 双人历史最高分 12000 返回开始画面”，5300 + 6700 = 12000，与预期一致。`localStorage` 双人键 12000、单人键 777。点“返回开始画面”后显示“单人历史最高分 777 双人历史最高分 12000”。关闭页面、同一浏览器上下文重新打开首页，仍显示单人 777、双人 12000（快照 `highScore 777`、`duoHighScore 12000`）。
+- 失败画面一侧（第 1 轮已验并符合：新纪录、低于纪录、记录无效、单人不动双人键）本轮未改动，结合本轮通关一侧，本条全部内容都已在测试环境上亲手验过。
+- 证据：`evidence/victory/01-victory-1440.png`、`evidence/victory/03-back-to-start.png`、`evidence/victory/04-reopened.png`、`evidence/victory/victory.json`、`evidence/victory/steps.md`、`evidence/victory/input-log-seed8.json`、`evidence/victory/L5-levelClear.png`；失败一侧沿用 `evidence/endgame/endgame.json`、`evidence/endgame/A-new-record-1-gameover.png`、`evidence/endgame/A-new-record-3-reopened.png`
+
+### LF-009 双人失败 / 全部通关画面 —— 达标（第 2 轮）
+- 对照原型 `duo-victory.html`（`evidence/victory/prototype-duo-victory-1440.png`）：实际画面与原型结构相同，居中卡片标题为金色“全部通关”，下方小字“双人模式”；逐行“1P 得分 5300”“2P 得分 6700”（1P 金黄标签、2P 紫色标签，行间有分隔线）；“两人合计 12000”用强调色；下面一行“双人历史最高分 12000”；最下方金色“返回开始画面”按钮。数值列右对齐。
+- 宽度：1440、1024、390 三种宽度下卡片内容完整、各行对齐，没有横向滚动（`scrollWidth` 等于视口宽：1024/1024、390/390）。
+- 说明：1440 截图第一次是在全部通关后只推进虚拟时钟就截的，卡片还处在 CSS 渐入的半透明状态；等 1.5 秒真实时间后重截，卡片已不透明，证据用重截的图。这是截图时机造成的，不是产品现象。
+- 失败画面一侧沿用第 1 轮结论（已对照原型 `duo-gameover.html` 符合）。
+- 证据：`evidence/victory/01-victory-1440.png`、`evidence/victory/02-victory-1024.png`、`evidence/victory/02-victory-390.png`、`evidence/victory/prototype-duo-victory-1440.png`、`evidence/victory/victory.json`；失败一侧沿用 `evidence/layout/1440-duo-gameover.png`、`evidence/layout/390-duo-gameover.png`
+
+### 第 2 轮未申报的自定事项与观察
+- 未申报的自定事项：未发现。全部通关画面的内容与原型一致。
+- 观察：无新增。
+
+### 第 2 轮冒烟
+- 候选与第 1 轮相同（E2E-D2 `tests/e2e/duo-play.spec.ts`、E2E-D3 `tests/e2e/duo-end-and-record.spec.ts`）。实现报告本次没有“冒烟用例更新”。
+
+### 第 2 轮汇总
+
+| 结论 | 条目 |
+|---|---|
+| 达标（2） | AC-13、LF-009 |
+| 不达标（0） | — |
+| 无法验证（0） | — |
+
+加上沿用的第 1 轮结论：24 条全部达标，没有发现产品缺陷。
+
 ## 进度
 
-- 已验：AC-1～AC-14、LF-001～LF-010（全部 24 条）
+- 本轮要验：AC-13、LF-009
+- 已验：AC-13（达标）、LF-009（达标）
 - 剩余：无
 - 下一步：提交结果信封

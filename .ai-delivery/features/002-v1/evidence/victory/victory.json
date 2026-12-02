@@ -1,0 +1,291 @@
+{
+  "seed": 8,
+  "steps": 4379,
+  "levels": [
+    {
+      "step": 0,
+      "level": 1,
+      "screen": "levelIntro",
+      "players": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "firepower": 0
+        },
+        {
+          "slot": 2,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "firepower": 0
+        }
+      ],
+      "enemiesRemaining": 10
+    },
+    {
+      "step": 610,
+      "level": 1,
+      "screen": "levelClear",
+      "players": [
+        {
+          "slot": 1,
+          "score": 700,
+          "lives": 3,
+          "out": false,
+          "firepower": 0
+        },
+        {
+          "slot": 2,
+          "score": 700,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 0
+    },
+    {
+      "step": 650,
+      "level": 2,
+      "screen": "levelIntro",
+      "players": [
+        {
+          "slot": 1,
+          "score": 700,
+          "lives": 3,
+          "out": false,
+          "firepower": 0
+        },
+        {
+          "slot": 2,
+          "score": 700,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 12
+    },
+    {
+      "step": 1500,
+      "level": 2,
+      "screen": "levelClear",
+      "players": [
+        {
+          "slot": 1,
+          "score": 2100,
+          "lives": 3,
+          "out": false,
+          "firepower": 0
+        },
+        {
+          "slot": 2,
+          "score": 1200,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 0
+    },
+    {
+      "step": 1540,
+      "level": 3,
+      "screen": "levelIntro",
+      "players": [
+        {
+          "slot": 1,
+          "score": 2100,
+          "lives": 3,
+          "out": false,
+          "firepower": 0
+        },
+        {
+          "slot": 2,
+          "score": 1200,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 14
+    },
+    {
+      "step": 2400,
+      "level": 3,
+      "screen": "levelClear",
+      "players": [
+        {
+          "slot": 1,
+          "score": 3100,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        },
+        {
+          "slot": 2,
+          "score": 2600,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 0
+    },
+    {
+      "step": 2440,
+      "level": 4,
+      "screen": "levelIntro",
+      "players": [
+        {
+          "slot": 1,
+          "score": 3100,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        },
+        {
+          "slot": 2,
+          "score": 2600,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 16
+    },
+    {
+      "step": 3320,
+      "level": 4,
+      "screen": "levelClear",
+      "players": [
+        {
+          "slot": 1,
+          "score": 4100,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        },
+        {
+          "slot": 2,
+          "score": 4500,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 0
+    },
+    {
+      "step": 3360,
+      "level": 5,
+      "screen": "levelIntro",
+      "players": [
+        {
+          "slot": 1,
+          "score": 4100,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        },
+        {
+          "slot": 2,
+          "score": 4500,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 18
+    },
+    {
+      "step": 4340,
+      "level": 5,
+      "screen": "levelClear",
+      "players": [
+        {
+          "slot": 1,
+          "score": 5300,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        },
+        {
+          "slot": 2,
+          "score": 6700,
+          "lives": 3,
+          "out": false,
+          "firepower": 1
+        }
+      ],
+      "enemiesRemaining": 0
+    }
+  ],
+  "final": {
+    "screen": "victory",
+    "level": 5,
+    "players": [
+      {
+        "slot": 1,
+        "score": 5300,
+        "lives": 3,
+        "out": false
+      },
+      {
+        "slot": 2,
+        "score": 6700,
+        "lives": 3,
+        "out": false
+      }
+    ],
+    "duoHighScore": 12000,
+    "highScore": 777,
+    "base": {
+      "x": 6,
+      "y": 12,
+      "destroyed": false
+    }
+  },
+  "victoryDom": {
+    "dialogs": [
+      "全部通关 双人模式 1P 得分 5300 2P 得分 6700 两人合计 12000 双人历史最高分 12000 返回开始画面",
+      "怎么玩 电脑单人：方向键 或 W / A / S / D 移动，空格开火 电脑双人（两人共用一个键盘）： 1P WASD 移动，空格 开火 2P ↑←↓→ 方向键移动，回车 开火 两人各有 3 条生命；队友的子弹不会伤到自己；道具谁拾取谁生效；两人生命都用完或指挥所被击中即失败 手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹 目标：消灭本关全部敌方坦克，同时保护底部的指挥所 砖墙可以打碎，钢墙打不穿，水面不能通过 声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。"
+    ],
+    "ls": {
+      "steel-defense.duoHighScore.v1": "12000",
+      "steel-defense.highScore.v1": "777"
+    },
+    "scrollW": 1440,
+    "clientW": 1440,
+    "bodyText": "钢铁防线 静音 全部通关 双人模式 1P 得分 5300 2P 得分 6700 两人合计 12000 双人历史最高分 12000 返回开始画面 怎么玩 电脑单人：方向键 或 W / A / S / D 移动，空格开火 电脑双人（两人共用一个键盘）： 1P WASD 移动，空格 开火 2P ↑←↓→ 方向键移动，回车 开火 两人各有 3 条生命；队友的子弹不会伤到自己；道具谁拾取谁生效；两人生命都用完或指挥所被击中即失败 手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹 目标：消灭本关全部敌方坦克，同时保护底部的指挥所 砖墙可以打碎，钢墙打不穿，水面不能通过 声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。"
+  },
+  "scroll1024": {
+    "scrollW": 1024,
+    "clientW": 1024
+  },
+  "scroll390": {
+    "scrollW": 390,
+    "clientW": 390
+  },
+  "backToStart": {
+    "text": "钢铁防线 静音 钢铁防线 驾驶坦克，守住指挥所，击退来犯的敌方坦克。 怎么玩 电脑单人：方向键 或 W / A / S / D 移动，空格开火 电脑双人（两人共用一个键盘）： 1P WASD 移动，空格 开火 2P ↑←↓→ 方向键移动，回车 开火 两人各有 3 条生命；队友的子弹不会伤到自己；道具谁拾取谁生效；两人生命都用完或指挥所被击中即失败 手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹 目标：消灭本关全部敌方坦克，同时保护底部的指挥所 砖墙可以打碎，钢墙打不穿，水面不能通过 声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。 单人游戏 1 名玩家 双人游戏 2 名玩家 · 同一键盘 单人历史最高分 777 双人历史最高分 12000",
+    "ls": {
+      "steel-defense.duoHighScore.v1": "12000",
+      "steel-defense.highScore.v1": "777"
+    }
+  },
+  "reopened": {
+    "text": "钢铁防线 静音 钢铁防线 驾驶坦克，守住指挥所，击退来犯的敌方坦克。 怎么玩 电脑单人：方向键 或 W / A / S / D 移动，空格开火 电脑双人（两人共用一个键盘）： 1P WASD 移动，空格 开火 2P ↑←↓→ 方向键移动，回车 开火 两人各有 3 条生命；队友的子弹不会伤到自己；道具谁拾取谁生效；两人生命都用完或指挥所被击中即失败 手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹 目标：消灭本关全部敌方坦克，同时保护底部的指挥所 砖墙可以打碎，钢墙打不穿，水面不能通过 声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。 单人游戏 1 名玩家 双人游戏 2 名玩家 · 同一键盘 单人历史最高分 777 双人历史最高分 12000",
+    "ls": {
+      "steel-defense.duoHighScore.v1": "12000",
+      "steel-defense.highScore.v1": "777"
+    },
+    "snap": {
+      "highScore": 777,
+      "duoHighScore": 12000,
+      "screen": "start"
+    }
+  }
+}
