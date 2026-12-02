@@ -1,0 +1,20 @@
+{
+  "schemaVersion" : 2,
+  "cases" : [ {
+    "id" : "SMK-001",
+    "title" : "E2E-D2 双人对局主路径（两辆坦克、各自按键与同时按键、状态栏、队友不误伤）",
+    "command" : "npm ci --no-audit --no-fund && E2E_BASE_URL=\"$AIDH_SERVICE_WEB_URL\" npx playwright test -c playwright.e2e.config.ts tests/e2e/duo-play.spec.ts",
+    "source" : {
+      "deliveryId" : "DLV-20261201-BDC7F15DA0F4"
+    },
+    "lastSeconds" : null
+  }, {
+    "id" : "SMK-002",
+    "title" : "E2E-D3 双人结束与纪录（双人失败画面四项，重开后双人最高分保留、单人不变）",
+    "command" : "npm ci --no-audit --no-fund && E2E_BASE_URL=\"$AIDH_SERVICE_WEB_URL\" npx playwright test -c playwright.e2e.config.ts tests/e2e/duo-end-and-record.spec.ts",
+    "source" : {
+      "deliveryId" : "DLV-20261201-BDC7F15DA0F4"
+    },
+    "lastSeconds" : null
+  } ]
+}
