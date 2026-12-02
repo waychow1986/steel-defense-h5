@@ -7,7 +7,7 @@
     <title>钢铁防线</title>
   </head>
   <body>
-    <div id="app" class="app" data-screen="start">
+    <div id="app" class="app" data-screen="start" data-mode="single">
       <header class="app-header">
         <h1 class="app-title">钢铁防线</h1>
         <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
@@ -15,8 +15,20 @@
 
       <section class="hud" id="hud" role="group" aria-label="战况">
         <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">1</output></span>
-        <span class="hud-item"><span class="hud-label">分数</span><output id="hud-score" role="status" aria-label="分数">0</output></span>
-        <span class="hud-item"><span class="hud-label">生命</span><output id="hud-lives" role="status" aria-label="生命">3</output></span>
+        <span class="hud-item only-single"><span class="hud-label">分数</span><output id="hud-score" role="status" aria-label="分数">0</output></span>
+        <span class="hud-item only-single"><span class="hud-label">生命</span><output id="hud-lives" role="status" aria-label="生命">3</output></span>
+        <span class="hud-player p1 only-duo" id="hud-p1" role="group" aria-label="1P">
+          <span class="p-chip p1">1P</span>
+          <span class="hud-item"><span class="hud-label">生命</span><output id="hud-p1-lives" role="status" aria-label="1P 生命">3</output></span>
+          <span class="hud-item"><span class="hud-label">得分</span><output id="hud-p1-score" role="status" aria-label="1P 得分">0</output></span>
+          <span class="out-tag" hidden>出局</span>
+        </span>
+        <span class="hud-player p2 only-duo" id="hud-p2" role="group" aria-label="2P">
+          <span class="p-chip p2">2P</span>
+          <span class="hud-item"><span class="hud-label">生命</span><output id="hud-p2-lives" role="status" aria-label="2P 生命">3</output></span>
+          <span class="hud-item"><span class="hud-label">得分</span><output id="hud-p2-score" role="status" aria-label="2P 得分">0</output></span>
+          <span class="out-tag" hidden>出局</span>
+        </span>
         <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">0</output></span>
       </section>
 
@@ -30,6 +42,7 @@
           <div class="overlay-card">
             <p class="overlay-big" id="intro-level">第 1 关</p>
             <p id="intro-enemies">敌人 10 辆</p>
+            <p class="intro-note" id="intro-note" hidden></p>
           </div>
         </div>
         <div class="overlay" id="overlay-clear" role="dialog" aria-label="过关" hidden>
@@ -38,16 +51,42 @@
         <div class="overlay" id="overlay-gameover" role="dialog" aria-label="失败" hidden>
           <div class="overlay-card">
             <p class="overlay-big">失败</p>
-            <p>本局分数 <output role="status" aria-label="本局分数" id="gameover-score">0</output></p>
-            <p>历史最高分 <output role="status" aria-label="历史最高分" id="gameover-high">0</output></p>
+            <div class="only-single">
+              <p>本局分数 <output role="status" aria-label="本局分数" id="gameover-score">0</output></p>
+              <p>历史最高分 <output role="status" aria-label="历史最高分" id="gameover-high">0</output></p>
+            </div>
+            <div class="only-duo">
+              <p class="sub">双人模式</p>
+              <table class="score-table" aria-label="本局得分">
+                <tbody>
+                  <tr><th scope="row"><span class="p-chip p1">1P</span> 得分</th><td><output role="status" aria-label="1P 得分" id="gameover-p1">0</output></td></tr>
+                  <tr><th scope="row"><span class="p-chip p2">2P</span> 得分</th><td><output role="status" aria-label="2P 得分" id="gameover-p2">0</output></td></tr>
+                  <tr class="total"><th scope="row">两人合计</th><td><output role="status" aria-label="两人合计" id="gameover-total">0</output></td></tr>
+                </tbody>
+              </table>
+              <p>双人历史最高分 <output role="status" aria-label="双人历史最高分" id="gameover-high-duo">0</output></p>
+            </div>
             <button type="button" class="primary-btn" data-action="to-start">返回开始画面</button>
           </div>
         </div>
         <div class="overlay" id="overlay-victory" role="dialog" aria-label="全部通关" hidden>
           <div class="overlay-card">
             <p class="overlay-big">全部通关</p>
-            <p>本局分数 <output role="status" aria-label="本局分数" id="victory-score">0</output></p>
-            <p>历史最高分 <output role="status" aria-label="历史最高分" id="victory-high">0</output></p>
+            <div class="only-single">
+              <p>本局分数 <output role="status" aria-label="本局分数" id="victory-score">0</output></p>
+              <p>历史最高分 <output role="status" aria-label="历史最高分" id="victory-high">0</output></p>
+            </div>
+            <div class="only-duo">
+              <p class="sub">双人模式</p>
+              <table class="score-table" aria-label="本局得分">
+                <tbody>
+                  <tr><th scope="row"><span class="p-chip p1">1P</span> 得分</th><td><output role="status" aria-label="1P 得分" id="victory-p1">0</output></td></tr>
+                  <tr><th scope="row"><span class="p-chip p2">2P</span> 得分</th><td><output role="status" aria-label="2P 得分" id="victory-p2">0</output></td></tr>
+                  <tr class="total"><th scope="row">两人合计</th><td><output role="status" aria-label="两人合计" id="victory-total">0</output></td></tr>
+                </tbody>
+              </table>
+              <p>双人历史最高分 <output role="status" aria-label="双人历史最高分" id="victory-high-duo">0</output></p>
+            </div>
             <button type="button" class="primary-btn" data-action="to-start">返回开始画面</button>
           </div>
         </div>
@@ -72,15 +111,33 @@
           <section class="how-to" id="how-to" aria-labelledby="how-to-title">
             <h2 id="how-to-title">怎么玩</h2>
             <ul>
-              <li>电脑：方向键 或 W / A / S / D 移动，空格开火</li>
+              <li class="only-desktop">电脑单人：方向键 或 W / A / S / D 移动，空格开火</li>
+              <li class="only-desktop">电脑双人（两人共用一个键盘）：
+                <ul class="duo-keys">
+                  <li><span class="p-chip p1">1P</span> <kbd class="key">W</kbd><kbd class="key">A</kbd><kbd class="key">S</kbd><kbd class="key">D</kbd> 移动，<kbd class="key">空格</kbd> 开火</li>
+                  <li><span class="p-chip p2">2P</span> <kbd class="key">↑</kbd><kbd class="key">←</kbd><kbd class="key">↓</kbd><kbd class="key">→</kbd> 方向键移动，<kbd class="key">回车</kbd> 开火</li>
+                </ul>
+                两人各有 3 条生命；队友的子弹不会伤到自己；道具谁拾取谁生效；两人生命都用完或指挥所被击中即失败
+              </li>
+              <li class="only-touch">电脑：方向键 或 W / A / S / D 移动，空格开火</li>
               <li>手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹</li>
               <li>目标：消灭本关全部敌方坦克，同时保护底部的指挥所</li>
               <li>砖墙可以打碎，钢墙打不穿，水面不能通过</li>
               <li>声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。</li>
             </ul>
           </section>
-          <button type="button" class="primary-btn" id="start-btn">开始游戏</button>
-          <p class="high-score">历史最高分 <output role="status" aria-label="历史最高分" id="start-high">0</output></p>
+          <div class="start-actions" id="start-actions">
+            <div class="mode-select only-desktop" role="group" aria-label="选择模式">
+              <button type="button" class="primary-btn mode-btn" id="start-single-btn" aria-label="单人游戏">单人游戏<small>1 名玩家</small></button>
+              <button type="button" class="primary-btn mode-btn secondary" id="start-duo-btn" aria-label="双人游戏">双人游戏<small>2 名玩家 · 同一键盘</small></button>
+            </div>
+            <button type="button" class="primary-btn only-touch" id="start-btn">开始游戏</button>
+            <div class="high-scores only-desktop">
+              <p>单人历史最高分 <output role="status" aria-label="单人历史最高分" id="start-high-single">0</output></p>
+              <p>双人历史最高分 <output role="status" aria-label="双人历史最高分" id="start-high-duo">0</output></p>
+            </div>
+            <p class="high-score only-touch">历史最高分 <output role="status" aria-label="历史最高分" id="start-high">0</output></p>
+          </div>
         </div>
       </div>
 

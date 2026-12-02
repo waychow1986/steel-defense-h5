@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原型 · 手机单人游戏中 · 钢铁防线</title>
+    <link rel="stylesheet" href="game.css" />
+    <link rel="stylesheet" href="proto.css" />
+  </head>
+  <body class="proto">
+    <aside class="proto-notes" aria-label="原型说明">
+      <p><span class="proto-badge">原型 · 第 2 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意，画布上的<span style="color:#c2185b">粉色批注</span>也只是说明。第 1 轮的 7 条待定规则已在第 2 轮按推荐确定（见 ROUNDS.md）。</p>
+      <h2>本画面：手机 · 单人游戏中（与现在相同）</h2>
+      <ul><li>单辆金黄色坦克，状态栏为单人样式；下方虚拟方向键和开火按钮照常可用。</li><li>失败 / 通关画面与现在相同（本局分数 + 历史最高分）。</li></ul>
+      <p class="ac">对应验收：AC-3</p>
+      <h2>本画面涉及的规则决定</h2>
+      <ul><li>无。</li></ul>
+      <a class="next" href="mobile-start.html">下一步：回到手机开始画面 ▸</a>
+      <h2>全部画面</h2>
+      <nav id="proto-nav" aria-label="原型画面"></nav>
+    </aside>
+    <div class="proto-viewport phone-wrap"><p class="phone-caption">手机竖屏示意（390 宽）</p><div class="phone"><div id="app" class="app is-touch" data-screen="playing">
+      <header class="app-header">
+        <h1 class="app-title">钢铁防线</h1>
+        <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
+      </header>
+      <section class="hud" id="hud" role="group" aria-label="战况">
+        <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">1</output></span>
+        <span class="hud-item"><span class="hud-label">分数</span><output id="hud-score" role="status" aria-label="分数">200</output></span>
+        <span class="hud-item"><span class="hud-label">生命</span><output id="hud-lives" role="status" aria-label="生命">3</output></span>
+        <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">9</output></span>
+      </section>
+      <main class="stage" id="stage">
+        <div class="board" id="board">
+          <canvas id="battlefield" role="img" aria-label="战场"></canvas>
+          
+          
+        </div>
+        
+      </main>
+      <aside class="side-panel" id="side-panel"></aside>
+      <div class="controls" id="controls">
+        <div class="dpad" role="group" aria-label="方向键">
+          <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="向上">▲</button>
+          <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="向左">◀</button>
+          <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="向右">▶</button>
+          <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="向下">▼</button>
+        </div>
+        <button type="button" class="fire-btn" id="fire-btn">开火</button>
+      </div>
+      
+    </div></div></div>
+    <script>window.SCENE = {"level": 1, "tanks": [{"kind": "p1", "x": 4.0625, "y": 10.0625, "dir": "up"}, {"kind": "normal", "x": 3.0625, "y": 3.0625, "dir": "down"}, {"kind": "fast", "x": 12.0625, "y": 1.0625, "dir": "left", "carrier": true}]};</script>
+    <script src="proto.js"></script>
+  </body>
+</html>

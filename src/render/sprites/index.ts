@@ -2,11 +2,13 @@ import { CONFIG } from '../../game/config';
 import { CELL_BRICK, CELL_EMPTY, CELL_STEEL, CELL_WATER, type Dir, type MapGrid, type PowerUpType, type TankType } from '../../game/types';
 import type { DrawOptions } from './art';
 import { drawBase, drawBullet, drawMuzzle, drawPowerUp, MUZZLE_FRAMES } from './items';
-import { drawTankBarrel, drawTankHull, drawTankTurret } from './tank';
+import { drawTankBarrel, drawTankHull, drawTankTurret, type SpriteKind } from './tank';
 import { drawTerrain } from './terrain';
 
 export const DIRS: readonly Dir[] = ['up', 'right', 'down', 'left'];
 export const TANK_TYPES: readonly TankType[] = ['player', 'normal', 'fast', 'heavy'];
+/** Every tank look that gets sprites: the four tank types plus the 2P colour variant (TD-203). */
+export const SPRITE_KINDS: readonly SpriteKind[] = [...TANK_TYPES, 'player2'];
 export const POWER_UP_TYPES: readonly PowerUpType[] = ['shield', 'firepower'];
 
 /** One drawable sprite recipe; `shadow` says whether the sprite casts the shared shadow. */
@@ -28,7 +30,7 @@ function sampleMap(): MapGrid {
 /** Every sprite recipe in the game (UT-art checks palette use, shadow offset and outline width on all of them). */
 export function allRecipes(): SpriteRecipe[] {
   const list: SpriteRecipe[] = [];
-  for (const type of TANK_TYPES) {
+  for (const type of SPRITE_KINDS) {
     for (const dir of DIRS) {
       for (const hit of [false, true]) {
         for (let phase = 0; phase < CONFIG.treadPhases; phase++) {

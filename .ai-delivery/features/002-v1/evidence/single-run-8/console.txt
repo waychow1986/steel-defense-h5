@@ -1,0 +1,23 @@
+36 screen levelIntro->playing L1 {"level":"1","score":"0","lives":"3","en":"10","p1vis":false,"scoreVis":true} 1 single
+210 score 0->100 {"level":"1","score":"100","lives":"3","en":"9","p1vis":false,"scoreVis":true} 1 single
+213 life 3->2 {"level":"1","score":"100","lives":"2","en":"9","p1vis":false,"scoreVis":true} 1 single
+301 score 100->300 {"level":"1","score":"300","lives":"2","en":"8","p1vis":false,"scoreVis":true} 1 single
+304 hint "护盾" | shield {"level":"1","score":"300","lives":"2","en":"8","p1vis":false,"scoreVis":true} 1 single
+337 score 300->400 {"level":"1","score":"400","lives":"2","en":"7","p1vis":false,"scoreVis":true} 1 single
+391 score 400->500 {"level":"1","score":"500","lives":"2","en":"6","p1vis":false,"scoreVis":true} 1 single
+418 score 500->600 {"level":"1","score":"600","lives":"2","en":"5","p1vis":false,"scoreVis":true} 1 single
+425 score 600->700 {"level":"1","score":"700","lives":"2","en":"4","p1vis":false,"scoreVis":true} 1 single
+587 score 700->900 {"level":"1","score":"900","lives":"2","en":"3","p1vis":false,"scoreVis":true} 1 single
+595 score 900->1000 {"level":"1","score":"1000","lives":"2","en":"2","p1vis":false,"scoreVis":true} 1 single
+628 hint "火力升级" | firepower {"level":"1","score":"1000","lives":"2","en":"2","p1vis":false,"scoreVis":true} 1 single
+662 life 2->1 {"level":"1","score":"1000","lives":"1","en":"2","p1vis":false,"scoreVis":true} 1 single
+777 score 1000->1300 {"level":"1","score":"1300","lives":"1","en":"1","p1vis":false,"scoreVis":true} 1 single
+796 score 1300->1400 {"level":"1","score":"1400","lives":"1","en":"0","p1vis":false,"scoreVis":true} 1 single
+821 screen playing->levelClear L1 {"level":"1","score":"1400","lives":"1","en":"0","p1vis":false,"scoreVis":true} 1 single
+861 screen levelClear->levelIntro L2 {"level":"2","score":"1400","lives":"1","en":"12","p1vis":false,"scoreVis":true} 1 single
+897 screen levelIntro->playing L2 {"level":"2","score":"1400","lives":"1","en":"12","p1vis":false,"scoreVis":true} 1 single
+999 score 1400->1500 {"level":"2","score":"1500","lives":"1","en":"11","p1vis":false,"scoreVis":true} 1 single
+1000 life 1->0 {"level":"2","score":"1500","lives":"0","en":"11","p1vis":false,"scoreVis":true} 1 single
+1025 screen playing->gameOver L2 {"level":"2","score":"1500","lives":"0","en":"11","p1vis":false,"scoreVis":false} 1 single
+MISMATCH 0 []
+END {"dialogs":["失败 本局分数 1500 历史最高分 1500 返回开始画面"],"ls":{"steel-defense.duoHighScore.v1":"5000","steel-defense.highScore.v1":"1500"}} {"single":"1500","duo":"5000"}

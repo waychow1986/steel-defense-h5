@@ -3,6 +3,8 @@ export type Screen = 'start' | 'levelIntro' | 'playing' | 'levelClear' | 'gameOv
 export type EnemyType = 'normal' | 'fast' | 'heavy';
 export type TankType = 'player' | EnemyType;
 export type PowerUpType = 'shield' | 'firepower';
+export type GameMode = 'single' | 'duo';
+export type PlayerSlotId = 1 | 2;
 
 /** Terrain cell values, one per 1/4-tile unit. */
 export const CELL_EMPTY = 0;
@@ -45,6 +47,8 @@ export interface Tank {
 export interface PlayerTank extends Tank {
   side: 'player';
   type: 'player';
+  /** Which player drives this tank (1P or 2P). */
+  slot: PlayerSlotId;
   shieldMs: number;
   firepower: 0 | 1;
   maxBullets: number;
@@ -54,6 +58,8 @@ export interface Bullet {
   id: number;
   owner: 'player' | 'enemy';
   ownerId: number;
+  /** Player bullets: the shooting player (scoring and no friendly fire survive the shooter's respawn). Missing means 1P. */
+  ownerSlot?: PlayerSlotId;
   /** Centre point, tiles. */
   x: number;
   y: number;
@@ -81,9 +87,10 @@ export type GameEvent =
   | { type: 'steelHit'; x: number; y: number }
   | { type: 'tankHit'; tankId: number; x: number; y: number; shielded: boolean }
   | { type: 'explode'; target: 'tank' | 'base'; x: number; y: number }
-  | { type: 'pickup'; powerUp: PowerUpType; x: number; y: number }
-  | { type: 'lifeLost'; lives: number }
-  | { type: 'scoreChanged'; score: number }
+  | { type: 'pickup'; powerUp: PowerUpType; x: number; y: number; slot?: PlayerSlotId }
+  | { type: 'lifeLost'; lives: number; slot?: PlayerSlotId }
+  /** `score` is the score of the player in `slot`. */
+  | { type: 'scoreChanged'; score: number; slot?: PlayerSlotId }
   | { type: 'enemySpawned'; tankId: number }
   | { type: 'levelClear'; level: number }
   | { type: 'gameOver' }
@@ -99,7 +106,16 @@ export interface LevelDef {
   carriers: readonly number[];
 }
 
+/** The 2P seat in duo mode; 1P keeps using `GameState.player/score/lives` (TD-201). */
+export interface PlayerSlotState {
+  slot: 2;
+  tank: PlayerTank | null;
+  score: number;
+  lives: number;
+}
+
 export interface GameState {
+  mode: GameMode;
   screen: Screen;
   level: number;
   score: number;
@@ -124,7 +140,10 @@ export interface GameState {
   nextId: number;
   map: MapGrid;
   base: Base;
+  /** 1P's tank. */
   player: PlayerTank | null;
+  /** 2P in duo mode; null in single mode. */
+  p2: PlayerSlotState | null;
   enemies: Tank[];
   bullets: Bullet[];
   powerUps: PowerUp[];

@@ -1,0 +1,654 @@
+{
+  "seed": "8",
+  "mism": [],
+  "end": {
+    "dialogs": [
+      "失败 本局分数 1500 历史最高分 1500 返回开始画面"
+    ],
+    "ls": {
+      "steel-defense.duoHighScore.v1": "5000",
+      "steel-defense.highScore.v1": "1500"
+    }
+  },
+  "startAfter": {
+    "single": "1500",
+    "duo": "5000"
+  },
+  "events": [
+    {
+      "i": 36,
+      "screen": "playing",
+      "level": 1,
+      "score": 0,
+      "lives": 3,
+      "en": 10,
+      "player": {
+        "x": 4.0625,
+        "y": 12.0625,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "0",
+        "lives": "3",
+        "en": "10",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 300,
+      "duoHighScore": 5000,
+      "ev": [
+        "screen levelIntro->playing L1"
+      ],
+      "shot": "single-run-8/001-screen.png"
+    },
+    {
+      "i": 210,
+      "screen": "playing",
+      "level": 1,
+      "score": 100,
+      "lives": 3,
+      "en": 9,
+      "player": {
+        "x": 1.0625,
+        "y": 8.012499999999985,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "100",
+        "lives": "3",
+        "en": "9",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 300,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 0->100"
+      ],
+      "shot": "single-run-8/002-score.png"
+    },
+    {
+      "i": 213,
+      "screen": "playing",
+      "level": 1,
+      "score": 100,
+      "lives": 2,
+      "en": 9,
+      "player": {
+        "x": 4.0625,
+        "y": 12.0625,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "100",
+        "lives": "2",
+        "en": "9",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 300,
+      "duoHighScore": 5000,
+      "ev": [
+        "life 3->2"
+      ],
+      "shot": "single-run-8/003-life.png"
+    },
+    {
+      "i": 301,
+      "screen": "playing",
+      "level": 1,
+      "score": 300,
+      "lives": 2,
+      "en": 8,
+      "player": {
+        "x": 1.5625,
+        "y": 8.412499999999998,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "300",
+        "lives": "2",
+        "en": "8",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 300,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 100->300"
+      ]
+    },
+    {
+      "i": 304,
+      "screen": "playing",
+      "level": 1,
+      "score": 300,
+      "lives": 2,
+      "en": 8,
+      "player": {
+        "x": 1.5625,
+        "y": 7.962499999999992,
+        "fp": 0,
+        "shield": 10000
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "300",
+        "lives": "2",
+        "en": "8",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "护盾",
+      "mode": "single",
+      "highScore": 300,
+      "duoHighScore": 5000,
+      "ev": [
+        "hint \"护盾\"",
+        "shield"
+      ],
+      "shot": "single-run-8/004-hint.png"
+    },
+    {
+      "i": 337,
+      "screen": "playing",
+      "level": 1,
+      "score": 400,
+      "lives": 2,
+      "en": 7,
+      "player": {
+        "x": 3.5625,
+        "y": 6.162500000000003,
+        "fp": 0,
+        "shield": 8350
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "400",
+        "lives": "2",
+        "en": "7",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 400,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 300->400"
+      ]
+    },
+    {
+      "i": 391,
+      "screen": "playing",
+      "level": 1,
+      "score": 500,
+      "lives": 2,
+      "en": 6,
+      "player": {
+        "x": 10.0625,
+        "y": 5.650000000000003,
+        "fp": 0,
+        "shield": 5650
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "500",
+        "lives": "2",
+        "en": "6",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 500,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 400->500"
+      ]
+    },
+    {
+      "i": 418,
+      "screen": "playing",
+      "level": 1,
+      "score": 600,
+      "lives": 2,
+      "en": 5,
+      "player": {
+        "x": 12.0625,
+        "y": 5.362500000000004,
+        "fp": 0,
+        "shield": 4300
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "600",
+        "lives": "2",
+        "en": "5",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 600,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 500->600"
+      ]
+    },
+    {
+      "i": 425,
+      "screen": "playing",
+      "level": 1,
+      "score": 700,
+      "lives": 2,
+      "en": 4,
+      "player": {
+        "x": 12.0625,
+        "y": 4.312500000000008,
+        "fp": 0,
+        "shield": 3950
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "700",
+        "lives": "2",
+        "en": "4",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 700,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 600->700"
+      ]
+    },
+    {
+      "i": 587,
+      "screen": "playing",
+      "level": 1,
+      "score": 900,
+      "lives": 2,
+      "en": 3,
+      "player": {
+        "x": 11.0625,
+        "y": 4.662500000000007,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "900",
+        "lives": "2",
+        "en": "3",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 900,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 700->900"
+      ]
+    },
+    {
+      "i": 595,
+      "screen": "playing",
+      "level": 1,
+      "score": 1000,
+      "lives": 2,
+      "en": 2,
+      "player": {
+        "x": 11.0625,
+        "y": 5.8625000000000025,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "1000",
+        "lives": "2",
+        "en": "2",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1000,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 900->1000"
+      ]
+    },
+    {
+      "i": 628,
+      "screen": "playing",
+      "level": 1,
+      "score": 1000,
+      "lives": 2,
+      "en": 2,
+      "player": {
+        "x": 11.0625,
+        "y": 0.9125000000000152,
+        "fp": 1,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "1000",
+        "lives": "2",
+        "en": "2",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "火力升级",
+      "mode": "single",
+      "highScore": 1000,
+      "duoHighScore": 5000,
+      "ev": [
+        "hint \"火力升级\"",
+        "firepower"
+      ],
+      "shot": "single-run-8/005-hint.png"
+    },
+    {
+      "i": 662,
+      "screen": "playing",
+      "level": 1,
+      "score": 1000,
+      "lives": 1,
+      "en": 2,
+      "player": {
+        "x": 4.0625,
+        "y": 12.1125,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "1000",
+        "lives": "1",
+        "en": "2",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1000,
+      "duoHighScore": 5000,
+      "ev": [
+        "life 2->1"
+      ],
+      "shot": "single-run-8/006-life.png"
+    },
+    {
+      "i": 777,
+      "screen": "playing",
+      "level": 1,
+      "score": 1300,
+      "lives": 1,
+      "en": 1,
+      "player": {
+        "x": 9.5625,
+        "y": 7.0124999999999815,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "1300",
+        "lives": "1",
+        "en": "1",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1300,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 1000->1300"
+      ]
+    },
+    {
+      "i": 796,
+      "screen": "playing",
+      "level": 1,
+      "score": 1400,
+      "lives": 1,
+      "en": 0,
+      "player": {
+        "x": 6.712499999999983,
+        "y": 7.0625,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "1400",
+        "lives": "1",
+        "en": "0",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1400,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 1300->1400"
+      ]
+    },
+    {
+      "i": 821,
+      "screen": "levelClear",
+      "level": 1,
+      "score": 1400,
+      "lives": 1,
+      "en": 0,
+      "player": {
+        "x": 6.712499999999983,
+        "y": 7.0625,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "1",
+        "score": "1400",
+        "lives": "1",
+        "en": "0",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1400,
+      "duoHighScore": 5000,
+      "ev": [
+        "screen playing->levelClear L1"
+      ],
+      "shot": "single-run-8/007-screen.png"
+    },
+    {
+      "i": 861,
+      "screen": "levelIntro",
+      "level": 2,
+      "score": 1400,
+      "lives": 1,
+      "en": 12,
+      "player": {
+        "x": 4.0625,
+        "y": 12.0625,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "2",
+        "score": "1400",
+        "lives": "1",
+        "en": "12",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1400,
+      "duoHighScore": 5000,
+      "ev": [
+        "screen levelClear->levelIntro L2"
+      ],
+      "shot": "single-run-8/008-screen.png",
+      "introShot": "single-run-8/009-intro-L2.png"
+    },
+    {
+      "i": 897,
+      "screen": "playing",
+      "level": 2,
+      "score": 1400,
+      "lives": 1,
+      "en": 12,
+      "player": {
+        "x": 4.0625,
+        "y": 12.0625,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "2",
+        "score": "1400",
+        "lives": "1",
+        "en": "12",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1400,
+      "duoHighScore": 5000,
+      "ev": [
+        "screen levelIntro->playing L2"
+      ],
+      "shot": "single-run-8/010-screen.png"
+    },
+    {
+      "i": 999,
+      "screen": "playing",
+      "level": 2,
+      "score": 1500,
+      "lives": 1,
+      "en": 11,
+      "player": {
+        "x": 0.0625,
+        "y": 8.462499999999949,
+        "fp": 0,
+        "shield": 0
+      },
+      "players": 1,
+      "hud": {
+        "level": "2",
+        "score": "1500",
+        "lives": "1",
+        "en": "11",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1500,
+      "duoHighScore": 5000,
+      "ev": [
+        "score 1400->1500"
+      ]
+    },
+    {
+      "i": 1000,
+      "screen": "playing",
+      "level": 2,
+      "score": 1500,
+      "lives": 0,
+      "en": 11,
+      "player": null,
+      "players": 1,
+      "hud": {
+        "level": "2",
+        "score": "1500",
+        "lives": "0",
+        "en": "11",
+        "p1vis": false,
+        "scoreVis": true
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1500,
+      "duoHighScore": 5000,
+      "ev": [
+        "life 1->0"
+      ],
+      "shot": "single-run-8/011-life.png"
+    },
+    {
+      "i": 1025,
+      "screen": "gameOver",
+      "level": 2,
+      "score": 1500,
+      "lives": 0,
+      "en": 11,
+      "player": null,
+      "players": 1,
+      "hud": {
+        "level": "2",
+        "score": "1500",
+        "lives": "0",
+        "en": "11",
+        "p1vis": false,
+        "scoreVis": false
+      },
+      "hint": "",
+      "mode": "single",
+      "highScore": 1500,
+      "duoHighScore": 5000,
+      "ev": [
+        "screen playing->gameOver L2"
+      ],
+      "shot": "single-run-8/012-screen.png",
+      "endShot": "single-run-8/013-end-gameOver.png"
+    }
+  ]
+}

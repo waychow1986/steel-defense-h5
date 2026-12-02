@@ -15,7 +15,7 @@ async function playAndScore(page: Page, stored: number): Promise<number> {
   await page.evaluate(([k, v]) => localStorage.setItem(k, v), [KEY, String(stored)]);
   await page.reload();
   await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
-  await page.getByRole('button', { name: '开始游戏' }).click();
+  await page.getByRole('button', { name: '单人游戏' }).click();
   await page.clock.runFor(2000);
   await destroyAll(page);
   await page.clock.runFor(100);
@@ -25,7 +25,7 @@ async function playAndScore(page: Page, stored: number): Promise<number> {
   return s.score;
 }
 
-const startHigh = (page: Page) => page.getByRole('dialog', { name: '开始画面' }).getByRole('status', { name: '历史最高分' });
+const startHigh = (page: Page) => page.getByRole('dialog', { name: '开始画面' }).getByRole('status', { name: '单人历史最高分', exact: true });
 
 test.describe('IT-06 high score persists (AC-14)', () => {
   test('a score above the record is saved during play and shown on the start screen after reload', async ({ page }) => {

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "stepId": "coding-plan",
+  "result": "done",
+  "summary": "写出双人同屏合作的编码计划：1P 沿用现有字段、2P 另设槽位（单人路径与现有单元测试不变），按模式分配按键的两套输入，2P 紫色精灵，按设备与模式切换的页面元素，双人历史最高分新存储键；给出页面元素、按键、诊断快照、存储的字段级契约，AC-1～AC-14 与单元、集成、端到端测试的对照，开发者命令（含对测试环境运行的 functionalTests）；无外部依赖，部署声明不变；测试环境造数入口作为 D-1 交技术负责人在批准时决定（推荐不加）。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/plan.md",
+    ".ai-delivery/features/002-v1/runtime/deployment.json"
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原型 · 双人失败画面 · 钢铁防线</title>
+    <link rel="stylesheet" href="game.css" />
+    <link rel="stylesheet" href="proto.css" />
+  </head>
+  <body class="proto">
+    <aside class="proto-notes" aria-label="原型说明">
+      <p><span class="proto-badge">原型 · 第 2 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意，画布上的<span style="color:#c2185b">粉色批注</span>也只是说明。第 1 轮的 7 条待定规则已在第 2 轮按推荐确定（见 ROUNDS.md）。</p>
+      <h2>本画面：双人 · 失败画面</h2>
+      <ul><li>两种情况判失败：两人生命都用完；指挥所被子弹击中（与现在相同，立即判负）。判定后 1200ms 出现失败画面。</li><li>分别显示 1P 得分、2P 得分、两人合计，以及<b>双人历史最高分</b>（按两人合计比较、与单人分开保存）。</li><li>本例：指挥所被击中（画面上指挥所已被摧毁）。合计 5,400 超过了原来的双人最高分，所以最高分显示为 5400；下次打开页面开始画面也显示 5400。单人历史最高分不变。</li><li>点“返回开始画面”回到开始画面，重新选模式。</li></ul>
+      <p class="ac">对应验收：AC-8、AC-13</p>
+      <h2>本画面涉及的规则决定</h2>
+      <ul><li>无。</li></ul>
+      <a class="next" href="index.html">下一步：返回开始画面 ▸</a>
+      <h2>全部画面</h2>
+      <nav id="proto-nav" aria-label="原型画面"></nav>
+    </aside>
+    <div class="proto-viewport"><div id="app" class="app" data-screen="gameOver">
+      <header class="app-header">
+        <h1 class="app-title">钢铁防线</h1>
+        <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
+      </header>
+      <section class="hud duo" id="hud" role="group" aria-label="战况">
+        <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">3</output></span>
+        <span class="hud-player p1 is-out" role="group" aria-label="1P"><span class="p-chip p1">1P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="1P 生命">0</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="1P 得分">3200</output></span><span class="out-tag">出局</span></span>
+        <span class="hud-player p2" role="group" aria-label="2P"><span class="p-chip p2">2P</span><span class="hud-item"><span class="hud-label">生命</span><output role="status" aria-label="2P 生命">1</output></span><span class="hud-item"><span class="hud-label">得分</span><output role="status" aria-label="2P 得分">2200</output></span></span>
+        <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">9</output></span>
+      </section>
+      <main class="stage" id="stage">
+        <div class="board" id="board">
+          <canvas id="battlefield" role="img" aria-label="战场"></canvas>
+          
+          
+        </div>
+        <div class="overlay is-visible" id="overlay-gameover" role="dialog" aria-label="失败">
+          <div class="overlay-card">
+            <p class="overlay-big">失败</p>
+            <p class="sub">双人模式</p>
+            <table class="score-table" aria-label="本局得分">
+              <tr><th><span class="p-chip p1">1P</span> 得分</th><td><output role="status" aria-label="1P 得分">3200</output></td></tr>
+              <tr><th><span class="p-chip p2">2P</span> 得分</th><td><output role="status" aria-label="2P 得分">2200</output></td></tr>
+              <tr class="total"><th>两人合计</th><td><output role="status" aria-label="两人合计">5400</output></td></tr>
+            </table>
+            <p>双人历史最高分 <output role="status" aria-label="双人历史最高分">5400</output></p>
+            <a class="primary-btn" data-action="to-start" href="index.html" style="display:inline-block;text-decoration:none">返回开始画面</a>
+          </div>
+        </div>
+      </main>
+      <aside class="side-panel" id="side-panel"></aside>
+      <div class="controls" id="controls">
+        <div class="dpad" role="group" aria-label="方向键">
+          <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="向上">▲</button>
+          <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="向左">◀</button>
+          <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="向右">▶</button>
+          <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="向下">▼</button>
+        </div>
+        <button type="button" class="fire-btn" id="fire-btn">开火</button>
+      </div>
+      
+    </div></div>
+    <script>window.SCENE = {"level": 1, "base": "destroyed", "tanks": [{"kind": "normal", "x": 6.0625, "y": 9.0625, "dir": "down"}, {"kind": "fast", "x": 2.0625, "y": 5.0625, "dir": "right"}]};</script>
+    <script src="proto.js"></script>
+  </body>
+</html>

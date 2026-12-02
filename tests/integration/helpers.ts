@@ -26,7 +26,7 @@ export async function startPlaying(page: Page, seed = 1): Promise<void> {
   await page.clock.install({ time: new Date('2026-01-01T00:00:00Z') });
   await page.goto(`/?seed=${seed}`);
   await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
-  await page.getByRole('button', { name: '开始游戏' }).click();
+  await page.getByRole('button', { name: /^(单人游戏|开始游戏)$/ }).click();
   await page.clock.runFor(100);
   expect((await snap(page)).screen).toBe('levelIntro');
   await page.clock.runFor(2000);

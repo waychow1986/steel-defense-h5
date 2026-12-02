@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>原型 · 手机开始画面 · 钢铁防线</title>
+    <link rel="stylesheet" href="game.css" />
+    <link rel="stylesheet" href="proto.css" />
+  </head>
+  <body class="proto">
+    <aside class="proto-notes" aria-label="原型说明">
+      <p><span class="proto-badge">原型 · 第 2 轮</span> 钢铁防线 · 双人同屏合作</p>
+      <p style="margin:4px 0 0;color:#555">左侧是原型说明，不属于游戏界面；右侧是做完后的样子。数据都是写死的示意，画布上的<span style="color:#c2185b">粉色批注</span>也只是说明。第 1 轮的 7 条待定规则已在第 2 轮按推荐确定（见 ROUNDS.md）。</p>
+      <h2>本画面：手机 · 开始画面（只有单人）</h2>
+      <ul><li>与现在完全相同：只有“开始游戏”按钮，没有双人选择。</li><li>只显示“历史最高分”（单人），不显示双人历史最高分；“怎么玩”不出现双人按键说明。<span class="decided">已定 R6</span></li><li>“手机”的判断沿用现有做法：以触摸为主、显示虚拟按键的设备（含平板）。</li></ul>
+      <p class="ac">对应验收：AC-3</p>
+      <h2>本画面涉及的规则决定</h2>
+      <ul><li>R6 电脑开始画面并排显示单人、双人历史最高分；手机开始画面只显示单人“历史最高分”，不显示双人按键说明。<span class="decided">已定：按推荐（第 2 轮）</span></li></ul>
+      <a class="next" href="mobile-playing.html">下一步：点“开始游戏” ▸</a>
+      <h2>全部画面</h2>
+      <nav id="proto-nav" aria-label="原型画面"></nav>
+    </aside>
+    <div class="proto-viewport phone-wrap"><p class="phone-caption">手机竖屏示意（390 宽）</p><div class="phone"><div id="app" class="app is-touch" data-screen="start">
+      <header class="app-header">
+        <h1 class="app-title">钢铁防线</h1>
+        <button type="button" class="mute-btn" id="mute-btn" aria-pressed="false">静音</button>
+      </header>
+      <section class="hud" id="hud" role="group" aria-label="战况">
+        <span class="hud-item"><span class="hud-label">关卡</span><output id="hud-level" role="status" aria-label="关卡">1</output></span>
+        <span class="hud-item"><span class="hud-label">分数</span><output id="hud-score" role="status" aria-label="分数">0</output></span>
+        <span class="hud-item"><span class="hud-label">生命</span><output id="hud-lives" role="status" aria-label="生命">3</output></span>
+        <span class="hud-item"><span class="hud-label">剩余敌人</span><output id="hud-enemies" role="status" aria-label="剩余敌人">10</output></span>
+      </section>
+      <main class="stage" id="stage">
+        <div class="board" id="board">
+          <canvas id="battlefield" role="img" aria-label="战场"></canvas>
+          
+          
+        </div>
+        
+      </main>
+      <aside class="side-panel" id="side-panel"></aside>
+      <div class="controls" id="controls">
+        <div class="dpad" role="group" aria-label="方向键">
+          <button type="button" class="dpad-btn dpad-up" data-dir="up" aria-label="向上">▲</button>
+          <button type="button" class="dpad-btn dpad-left" data-dir="left" aria-label="向左">◀</button>
+          <button type="button" class="dpad-btn dpad-right" data-dir="right" aria-label="向右">▶</button>
+          <button type="button" class="dpad-btn dpad-down" data-dir="down" aria-label="向下">▼</button>
+        </div>
+        <button type="button" class="fire-btn" id="fire-btn">开火</button>
+      </div>
+      <div class="overlay overlay-start is-visible" id="overlay-start" role="dialog" aria-label="开始画面">
+        <div class="overlay-card start-card">
+          <p class="start-title">钢铁防线</p>
+          <p class="tagline">驾驶坦克，守住指挥所，击退来犯的敌方坦克。</p>
+          <section class="how-to" id="how-to" aria-labelledby="how-to-title">
+            <h2 id="how-to-title">怎么玩</h2>
+            <ul>
+              <li>电脑：方向键 或 W / A / S / D 移动，空格开火</li>
+              <li>手机：按住屏幕下方的方向键移动，松开即停；按开火按钮发射子弹</li>
+              <li>目标：消灭本关全部敌方坦克，同时保护底部的指挥所</li>
+              <li>砖墙可以打碎，钢墙打不穿，水面不能通过</li>
+              <li>声音：右上角“静音”按钮可开关声音。手机处于静音模式等系统原因时，可能听不到音效。</li>
+            </ul>
+          </section>
+          <a class="primary-btn" id="start-btn" href="mobile-playing.html" style="text-align:center;text-decoration:none;width:max-content">开始游戏</a>
+          <p class="high-score">历史最高分 <output role="status" aria-label="历史最高分" id="start-high">12300</output></p>
+        </div>
+      </div>
+    </div></div></div>
+    <script>window.SCENE = {"level": 1, "tanks": []};</script>
+    <script src="proto.js"></script>
+  </body>
+</html>

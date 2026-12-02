@@ -12,7 +12,7 @@ async function openAt(page: Page, level: number): Promise<void> {
   await page.clock.install({ time: new Date('2026-01-01T00:00:00Z') });
   await page.goto(`/tests/integration/harness/index.html?seed=3&startLevel=${level}`);
   await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
-  await page.getByRole('button', { name: '开始游戏' }).click();
+  await page.getByRole('button', { name: '单人游戏' }).click();
   await page.clock.runFor(2000);
   expect((await snap(page)).screen).toBe('playing');
 }
@@ -48,7 +48,7 @@ test.describe('IT-07 last level and victory (AC-10, AC-18)', () => {
     await dialog.getByRole('button', { name: '返回开始画面' }).click();
     await page.clock.runFor(600);
     expect((await snap(page)).screen).toBe('start');
-    await expect(page.getByRole('dialog', { name: '开始画面' }).getByRole('status', { name: '历史最高分' })).toHaveText(String(s.score));
+    await expect(page.getByRole('dialog', { name: '开始画面' }).getByRole('status', { name: '单人历史最高分', exact: true })).toHaveText(String(s.score));
   });
 
   test('clearing level 1 leads to the level 2 intro with score and lives carried over', async ({ page }) => {

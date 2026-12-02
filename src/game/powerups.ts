@@ -1,4 +1,5 @@
 import { CONFIG } from './config';
+import { playerTanks, withSlot } from './players';
 import { tankCenter } from './tanks';
 import type { GameEvent, GameState, PlayerTank, PowerUpType, Tank } from './types';
 
@@ -31,15 +32,19 @@ function applyPowerUp(p: PlayerTank, type: PowerUpType): void {
   }
 }
 
-/** Only the player picks up power-ups: any overlap of its box with the power-up tile (A-3). */
+/**
+ * Only players pick up power-ups: any overlap of a player box with the power-up tile (A-3). The effect goes to
+ * the picker alone (FR-017); when both players touch it in the same step, 1P is checked first and gets it.
+ */
 export function collectPowerUps(state: GameState, events: GameEvent[]): void {
-  const p = state.player;
-  if (!p || state.powerUps.length === 0) return;
+  if (state.powerUps.length === 0) return;
+  const tanks = playerTanks(state);
+  if (tanks.length === 0) return;
   state.powerUps = state.powerUps.filter((u) => {
-    const over = p.x < u.x + 1 && u.x < p.x + S && p.y < u.y + 1 && u.y < p.y + S;
-    if (!over) return true;
+    const p = tanks.find((t) => t.x < u.x + 1 && u.x < t.x + S && t.y < u.y + 1 && u.y < t.y + S);
+    if (!p) return true;
     applyPowerUp(p, u.type);
-    events.push({ type: 'pickup', powerUp: u.type, x: u.x + 0.5, y: u.y + 0.5 });
+    events.push(withSlot(state, { type: 'pickup', powerUp: u.type, x: u.x + 0.5, y: u.y + 0.5 }, p.slot));
     return false;
   });
 }

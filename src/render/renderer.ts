@@ -1,11 +1,13 @@
 import { CONFIG } from '../game/config';
+import { playerTanks } from '../game/players';
 import { tankCenter } from '../game/tanks';
-import type { Dir, GameState, Tank } from '../game/types';
+import type { Dir, GameState, PlayerTank, Tank } from '../game/types';
 import type { Effects } from './effects';
 import { PALETTE } from './palette';
 import { particleAlpha } from './particles';
 import type { QualitySettings } from './quality';
 import { SpriteCache, type Sprite } from './sprites/cache';
+import type { SpriteKind } from './sprites/tank';
 import { TerrainLayer } from './terrain-layer';
 
 const STEP: Record<Dir, [number, number]> = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] };
@@ -87,9 +89,10 @@ export class Renderer {
     ctx.setTransform(t, 0, 0, t, shake.x * t, shake.y * t);
     this.blit(ctx, this.sprites.base(state.base.destroyed), state.base.x, state.base.y);
     for (const u of state.powerUps) this.blit(ctx, this.sprites.powerUp(u.type), u.x, u.y);
-    if (state.player) {
-      this.drawTank(ctx, state.player, effects);
-      if (state.player.shieldMs > 0) this.drawShield(ctx, state.player);
+    // Each player tank with its own shield ring (LF-006).
+    for (const p of playerTanks(state)) {
+      this.drawTank(ctx, p, effects);
+      if (p.shieldMs > 0) this.drawShield(ctx, p);
     }
     for (const e of state.enemies) {
       this.drawTank(ctx, e, effects);
@@ -120,12 +123,14 @@ export class Renderer {
   private drawTank(ctx: CanvasRenderingContext2D, tank: Tank, effects: Effects | null): void {
     const { x, y } = tankCenter(tank);
     const hit = (effects?.tankFlash(tank.id) ?? 0) > 0;
-    this.blit(ctx, this.sprites.hull(tank.type, tank.dir, tank.treadPhase, hit), x, y);
+    // 2P is the player tank in its own colours (TD-203).
+    const kind: SpriteKind = tank.side === 'player' && (tank as PlayerTank).slot === 2 ? 'player2' : tank.type;
+    this.blit(ctx, this.sprites.hull(kind, tank.dir, tank.treadPhase, hit), x, y);
     const k = Math.min(1, Math.max(0, tank.recoilMs / CONFIG.recoilMs));
     const [dx, dy] = STEP[tank.dir];
     const back = CONFIG.effects.recoil * k;
-    this.blit(ctx, this.sprites.barrel(tank.type, tank.dir, hit), x - dx * back, y - dy * back);
-    this.blit(ctx, this.sprites.turret(tank.type, tank.dir, hit), x, y);
+    this.blit(ctx, this.sprites.barrel(kind, tank.dir, hit), x - dx * back, y - dy * back);
+    this.blit(ctx, this.sprites.turret(kind, tank.dir, hit), x, y);
   }
 
   /** Fading streak through each bullet's recent positions (FR-034). */

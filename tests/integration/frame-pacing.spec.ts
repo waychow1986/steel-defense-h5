@@ -9,7 +9,7 @@ import { snap } from './helpers';
 test('20 s of level 1: average ≥55 fps and no frame gap of 100 ms or more', async ({ page }) => {
   test.setTimeout(60_000);
   await page.goto('/?seed=1');
-  await page.getByRole('button', { name: '开始游戏' }).click();
+  await page.getByRole('button', { name: '单人游戏' }).click();
   await expect.poll(async () => (await snap(page)).screen, { timeout: 10_000 }).toBe('playing');
   // Let the first second of play settle before the measured window starts.
   await page.waitForTimeout(1000);

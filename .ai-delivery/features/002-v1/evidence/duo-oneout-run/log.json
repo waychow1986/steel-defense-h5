@@ -1,0 +1,2961 @@
+{
+  "seed": "43",
+  "s1": "suicide",
+  "s2": "hunt",
+  "mism": [],
+  "end": {
+    "dialogs": [
+      "失败 双人模式 1P 得分 0 2P 得分 2800 两人合计 2800 双人历史最高分 2800 返回开始画面"
+    ],
+    "ls": {
+      "steel-defense.duoHighScore.v1": "2800"
+    }
+  },
+  "final": {
+    "screen": "gameOver",
+    "level": 2,
+    "players": [
+      {
+        "slot": 1,
+        "score": 0,
+        "lives": 0,
+        "out": true,
+        "tank": null,
+        "input": {
+          "direction": null,
+          "fire": false,
+          "lastResponseMs": 7
+        }
+      },
+      {
+        "slot": 2,
+        "score": 2800,
+        "lives": 0,
+        "out": true,
+        "tank": null,
+        "input": {
+          "direction": null,
+          "fire": false,
+          "lastResponseMs": 3
+        }
+      }
+    ],
+    "duoHighScore": 2800,
+    "highScore": 0,
+    "base": {
+      "x": 6,
+      "y": 12,
+      "destroyed": false
+    }
+  },
+  "events": [
+    {
+      "i": 9,
+      "t": 450,
+      "screen": "levelIntro",
+      "level": 1,
+      "en": 10,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "1",
+        "p1l": "3",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "0",
+        "en": "10",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 3 得分 0",
+        "p2txt": "2P 生命 3 得分 0",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [],
+      "ev": [],
+      "introShotLevel": 1,
+      "shot2": "duo-oneout-run/001-intro-L1.png"
+    },
+    {
+      "i": 36,
+      "t": 1800,
+      "screen": "playing",
+      "level": 1,
+      "en": 10,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "1",
+        "p1l": "3",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "0",
+        "en": "10",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 3 得分 0",
+        "p2txt": "2P 生命 3 得分 0",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [],
+      "ev": [
+        "screen levelIntro->playing L1"
+      ],
+      "shot": "duo-oneout-run/002-screen.png"
+    },
+    {
+      "i": 454,
+      "t": 22700,
+      "screen": "playing",
+      "level": 1,
+      "en": 9,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 10,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 200,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 11.063,
+            "y": 8.262,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "3",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "200",
+        "en": "9",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 3 得分 0",
+        "p2txt": "2P 生命 3 得分 200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 405,
+          "x": 2,
+          "y": 12.454166666666657,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 408,
+          "x": 12.5,
+          "y": 2.520833333333334,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 415,
+          "x": 11.5,
+          "y": 8.0125,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 0->200"
+      ],
+      "shot": "duo-oneout-run/003-P2-score.png"
+    },
+    {
+      "i": 465,
+      "t": 23250,
+      "screen": "playing",
+      "level": 1,
+      "en": 9,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 10,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 200,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 11.063,
+            "y": 7.912,
+            "dir": "up",
+            "shield": 9983,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "3",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "200",
+        "en": "9",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 3 得分 0",
+        "p2txt": "2P 生命 3 得分 200",
+        "hint": {
+          "text": "2P 护盾",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 408,
+          "x": 12.5,
+          "y": 7.470833333333346,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 415,
+          "x": 11.5,
+          "y": 3.0624999999999876,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-shield",
+        "hint \"2P 护盾\""
+      ],
+      "shot": "duo-oneout-run/004-P2-shield+hint.png"
+    },
+    {
+      "i": 495,
+      "t": 24750,
+      "screen": "playing",
+      "level": 1,
+      "en": 9,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 10,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 200,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 11.125,
+            "y": 8.063,
+            "dir": "right",
+            "shield": 8483,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "1",
+        "p1l": "3",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "200",
+        "en": "9",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 3 得分 0",
+        "p2txt": "2P 生命 3 得分 200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 471,
+          "x": 9.287499999999985,
+          "y": 3.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "hint \"\""
+      ],
+      "shot": "duo-oneout-run/005-hint.png"
+    },
+    {
+      "i": 503,
+      "t": 25150,
+      "screen": "playing",
+      "level": 1,
+      "en": 9,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 2,
+          "out": false,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 200,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 11.063,
+            "y": 7.463,
+            "dir": "up",
+            "shield": 8083,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "2",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "200",
+        "en": "9",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 2 得分 0",
+        "p2txt": "2P 生命 3 得分 200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 504,
+          "x": 11.5,
+          "y": 6.212499999999995,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P1-life 3->2",
+        "P1-hitbyEnemy shield=0 lives3->2 other3->3"
+      ],
+      "shot": "duo-oneout-run/006-P1-life+P1-hitbyEnemy.png"
+    },
+    {
+      "i": 507,
+      "t": 25350,
+      "screen": "playing",
+      "level": 1,
+      "en": 9,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 200,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 11.063,
+            "y": 6.863,
+            "dir": "up",
+            "shield": 7883,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "2",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "200",
+        "en": "9",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 2 得分 0",
+        "p2txt": "2P 生命 3 得分 200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 504,
+          "x": 11.5,
+          "y": 4.412499999999991,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P1-spawn 4.063,12.063,up,fp0"
+      ],
+      "shot": "duo-oneout-run/007-P1-spawn.png"
+    },
+    {
+      "i": 512,
+      "t": 25600,
+      "screen": "playing",
+      "level": 1,
+      "en": 8,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 11.55,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 300,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 11.063,
+            "y": 6.113,
+            "dir": "up",
+            "shield": 7633,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "2",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "300",
+        "en": "8",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 2 得分 0",
+        "p2txt": "2P 生命 3 得分 300",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 507,
+          "x": 9.587499999999974,
+          "y": 3.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 508,
+          "x": 11.5,
+          "y": 5.962500000000006,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 509,
+          "x": 0.6125000000000114,
+          "y": 1,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "P2-score 200->300"
+      ],
+      "shot": "duo-oneout-run/008-P2-score.png"
+    },
+    {
+      "i": 532,
+      "t": 26600,
+      "screen": "playing",
+      "level": 1,
+      "en": 7,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 10.4,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 400,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 12.063,
+            "y": 4.763,
+            "dir": "up",
+            "shield": 6633,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "2",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "400",
+        "en": "7",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 2 得分 0",
+        "p2txt": "2P 生命 3 得分 400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 513,
+          "x": 11.470833333333301,
+          "y": 3.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 514,
+          "x": 12.5,
+          "y": 4.5125000000000055,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 300->400"
+      ]
+    },
+    {
+      "i": 659,
+      "t": 32950,
+      "screen": "playing",
+      "level": 1,
+      "en": 6,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 9.5,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 500,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 12.063,
+            "y": 5.513,
+            "dir": "up",
+            "shield": 283,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "1",
+        "p1l": "2",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "500",
+        "en": "6",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 2 得分 0",
+        "p2txt": "2P 生命 3 得分 500",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 549,
+          "x": 0.5,
+          "y": 1.3124999999999933,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 551,
+          "x": 0.5,
+          "y": 9.275000000000016,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 552,
+          "x": 12.5,
+          "y": 2.129166666666668,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "P2-score 400->500"
+      ]
+    },
+    {
+      "i": 749,
+      "t": 37450,
+      "screen": "playing",
+      "level": 1,
+      "en": 6,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 500,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 3.563,
+            "y": 7.125,
+            "dir": "down",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "500",
+        "en": "6",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 3 得分 500",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 576,
+          "x": 4.5,
+          "y": 0.31249999999999073,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P1-life 2->1",
+        "P1-hitbyEnemy shield=0 lives2->1 other3->3"
+      ],
+      "shot": "duo-oneout-run/009-P1-life+P1-hitbyEnemy.png"
+    },
+    {
+      "i": 764,
+      "t": 38200,
+      "screen": "playing",
+      "level": 1,
+      "en": 5,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 600,
+          "lives": 3,
+          "out": false,
+          "tank": {
+            "x": 4.563,
+            "y": 8.012,
+            "dir": "down",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "3",
+        "p2s": "600",
+        "en": "5",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 3 得分 600",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 589,
+          "x": 5,
+          "y": 9.037499999999998,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P1-spawn 4.063,12.063,up,fp0",
+        "P2-score 500->600"
+      ],
+      "shot": "duo-oneout-run/010-P1-spawn+P2-score.png"
+    },
+    {
+      "i": 779,
+      "t": 38950,
+      "screen": "playing",
+      "level": 1,
+      "en": 5,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 9.812,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 600,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "600",
+        "en": "5",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 600",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 593,
+          "x": 4,
+          "y": 5.662499999999996,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 595,
+          "x": 2.5,
+          "y": 5.200000000000003,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "P2-life 3->2"
+      ],
+      "shot": "duo-oneout-run/011-P2-life.png"
+    },
+    {
+      "i": 784,
+      "t": 39200,
+      "screen": "playing",
+      "level": 1,
+      "en": 4,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 9.062,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 700,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.813,
+            "y": 12.063,
+            "dir": "right",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "700",
+        "en": "4",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 700",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 597,
+          "x": 11.23749999999998,
+          "y": 12.5,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 600->700"
+      ]
+    },
+    {
+      "i": 887,
+      "t": 44350,
+      "screen": "playing",
+      "level": 1,
+      "en": 3,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 5,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 800,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.763,
+            "y": 8.563,
+            "dir": "left",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "800",
+        "en": "3",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 800",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [],
+      "ev": [
+        "P2-score 700->800"
+      ]
+    },
+    {
+      "i": 891,
+      "t": 44550,
+      "screen": "playing",
+      "level": 1,
+      "en": 3,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 5,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 800,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.563,
+            "y": 7.962,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "800",
+        "en": "3",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 800",
+        "hint": {
+          "text": "2P 火力升级",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 670,
+          "x": 5,
+          "y": 6.7125,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 671,
+          "x": 2.1675,
+          "y": 7.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 672,
+          "x": 5,
+          "y": 7.745833333333325,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-firepower",
+        "hint \"2P 火力升级\""
+      ],
+      "shot": "duo-oneout-run/012-P2-firepower+hint.png"
+    },
+    {
+      "i": 893,
+      "t": 44650,
+      "screen": "playing",
+      "level": 1,
+      "en": 3,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 5,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 800,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.263,
+            "y": 8.063,
+            "dir": "left",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "800",
+        "en": "3",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 800",
+        "hint": {
+          "text": "2P 火力升级",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 671,
+          "x": 3.067500000000002,
+          "y": 7.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 672,
+          "x": 5,
+          "y": 6.445833333333324,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 673,
+          "x": 4.045833333333334,
+          "y": 8.5,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P1-hitbyP2 shield=0 lives1->1 other2->2"
+      ],
+      "shot": "duo-oneout-run/013-P1-hitbyP2.png"
+    },
+    {
+      "i": 910,
+      "t": 45500,
+      "screen": "playing",
+      "level": 1,
+      "en": 2,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.212,
+            "y": 5.063,
+            "dir": "right",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 1100,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 2.063,
+            "y": 7.912,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1100",
+        "en": "2",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 1100",
+        "hint": {
+          "text": "2P 火力升级",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 671,
+          "x": 10.717499999999987,
+          "y": 7.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 688,
+          "x": 2.5,
+          "y": 7.695833333333333,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 800->1100"
+      ]
+    },
+    {
+      "i": 921,
+      "t": 46050,
+      "screen": "playing",
+      "level": 1,
+      "en": 2,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 5,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 1100,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 1,
+            "y": 8.063,
+            "dir": "left",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1100",
+        "en": "2",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 1100",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 688,
+          "x": 2.5,
+          "y": 0.545833333333329,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 710,
+          "x": 0.5,
+          "y": 3.1624999999999925,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "hint \"\""
+      ],
+      "shot": "duo-oneout-run/014-hint.png"
+    },
+    {
+      "i": 982,
+      "t": 49100,
+      "screen": "playing",
+      "level": 1,
+      "en": 1,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 4.212,
+            "y": 5.063,
+            "dir": "right",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        },
+        {
+          "slot": 2,
+          "score": 1200,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 1.063,
+            "y": 7.912,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "1",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1200",
+        "en": "1",
+        "p1out": false,
+        "p2out": false,
+        "p1txt": "1P 生命 1 得分 0",
+        "p2txt": "2P 生命 2 得分 1200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 758,
+          "x": 2.954166666666669,
+          "y": 5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 759,
+          "x": 1.5,
+          "y": 7.529166666666665,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 760,
+          "x": 1.5,
+          "y": 7.695833333333333,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 1100->1200"
+      ]
+    },
+    {
+      "i": 985,
+      "t": 49250,
+      "screen": "playing",
+      "level": 1,
+      "en": 1,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1200,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 1,
+            "y": 8.063,
+            "dir": "left",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1200",
+        "en": "1",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 759,
+          "x": 1.5,
+          "y": 5.579166666666664,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 760,
+          "x": 1.5,
+          "y": 5.745833333333332,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "probe": {
+        "slot": 1,
+        "keys": [
+          "KeyW",
+          "Space"
+        ],
+        "before": {
+          "tank": null,
+          "lives": 0,
+          "bullets": 0,
+          "screen": "playing"
+        },
+        "after300ms": {
+          "tank": null,
+          "lives": 0,
+          "out": true,
+          "bullets": 0,
+          "screen": "playing",
+          "input": {
+            "direction": "up",
+            "fire": true,
+            "lastResponseMs": 7
+          }
+        }
+      },
+      "probeShot": "duo-oneout-run/015-P1-out-probe.png",
+      "ev": [
+        "P1-life 1->0",
+        "P1-out",
+        "P1-hitbyEnemy shield=0 lives1->0 other2->2"
+      ],
+      "shot": "duo-oneout-run/016-P1-life+P1-out+P1-hitbyEnemy.png"
+    },
+    {
+      "i": 1526,
+      "t": 76300,
+      "screen": "playing",
+      "level": 1,
+      "en": 0,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1400,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 7.712,
+            "y": 7.063,
+            "dir": "right",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1400",
+        "en": "0",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 1101,
+          "x": 11,
+          "y": 9.283333333333326,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 1103,
+          "x": 11.137499999999969,
+          "y": 7.5,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 1200->1400"
+      ]
+    },
+    {
+      "i": 1550,
+      "t": 77500,
+      "screen": "levelClear",
+      "level": 1,
+      "en": 0,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1400,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 7.712,
+            "y": 7.063,
+            "dir": "right",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "1",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1400",
+        "en": "0",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "",
+          "hidden": true
+        }
+      },
+      "eb": [
+        {
+          "id": 1101,
+          "x": 11,
+          "y": 9.283333333333326,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 1103,
+          "x": 11.137499999999969,
+          "y": 7.5,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "screen playing->levelClear L1"
+      ],
+      "shot": "duo-oneout-run/017-screen.png"
+    },
+    {
+      "i": 1590,
+      "t": 79500,
+      "screen": "levelIntro",
+      "level": 2,
+      "en": 12,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1400,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1400",
+        "en": "12",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [],
+      "ev": [
+        "screen levelClear->levelIntro L2"
+      ],
+      "shot": "duo-oneout-run/018-screen.png"
+    },
+    {
+      "i": 1599,
+      "t": 79950,
+      "screen": "levelIntro",
+      "level": 2,
+      "en": 12,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1400,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1400",
+        "en": "12",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [],
+      "ev": [],
+      "introShotLevel": 2,
+      "shot2": "duo-oneout-run/019-intro-L2.png"
+    },
+    {
+      "i": 1626,
+      "t": 81300,
+      "screen": "playing",
+      "level": 2,
+      "en": 12,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1400,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1400",
+        "en": "12",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [],
+      "ev": [
+        "screen levelIntro->playing L2"
+      ],
+      "shot": "duo-oneout-run/020-screen.png"
+    },
+    {
+      "i": 1830,
+      "t": 91500,
+      "screen": "playing",
+      "level": 2,
+      "en": 11,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1500,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 11.912,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1500",
+        "en": "11",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1500",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 41,
+          "x": 9.237499999999988,
+          "y": 8.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 42,
+          "x": 8.5,
+          "y": 11.362500000000004,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 43,
+          "x": 8.5,
+          "y": 11.695833333333333,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 1400->1500"
+      ]
+    },
+    {
+      "i": 1941,
+      "t": 97050,
+      "screen": "playing",
+      "level": 2,
+      "en": 10,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1700,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 8.563,
+            "y": 9.962,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1700",
+        "en": "10",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1700",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 248,
+          "x": 9,
+          "y": 9.412499999999998,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 1500->1700"
+      ]
+    },
+    {
+      "i": 2109,
+      "t": 105450,
+      "screen": "playing",
+      "level": 2,
+      "en": 9,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 1800,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 10.063,
+            "y": 10.363,
+            "dir": "down",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "1800",
+        "en": "9",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 1800",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 435,
+          "x": 0.5,
+          "y": 9.09166666666667,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 437,
+          "x": 7.158333333333346,
+          "y": 10.5,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 445,
+          "x": 10.5,
+          "y": 11.45416666666667,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 1700->1800"
+      ]
+    },
+    {
+      "i": 2188,
+      "t": 109400,
+      "screen": "playing",
+      "level": 2,
+      "en": 8,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2100,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 10.025,
+            "y": 10.563,
+            "dir": "right",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "2100",
+        "en": "8",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 2100",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 520,
+          "x": 3.5750000000000126,
+          "y": 11,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 522,
+          "x": 1.5,
+          "y": 7.358333333333336,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "P2-score 1800->2100"
+      ]
+    },
+    {
+      "i": 2312,
+      "t": 115600,
+      "screen": "playing",
+      "level": 2,
+      "en": 7,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2200,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 2.063,
+            "y": 9.563,
+            "dir": "left",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "2200",
+        "en": "7",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 2200",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [],
+      "ev": [
+        "P2-score 2100->2200"
+      ]
+    },
+    {
+      "i": 2431,
+      "t": 121550,
+      "screen": "playing",
+      "level": 2,
+      "en": 6,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2400,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 3.35,
+            "y": 10.563,
+            "dir": "right",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "2400",
+        "en": "6",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 2400",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 940,
+          "x": 8.60833333333333,
+          "y": 11,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 941,
+          "x": 4.608333333333329,
+          "y": 11,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 942,
+          "x": 0.5,
+          "y": 4.000000000000034,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "P2-score 2200->2400"
+      ]
+    },
+    {
+      "i": 2468,
+      "t": 123400,
+      "screen": "playing",
+      "level": 2,
+      "en": 5,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2500,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 4.063,
+            "y": 6.413,
+            "dir": "up",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "2500",
+        "en": "5",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 2500",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 962,
+          "x": 0.716666666666665,
+          "y": 7.5,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 963,
+          "x": 0.5,
+          "y": 9.333333333333345,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 964,
+          "x": 0.5,
+          "y": 4.690833333333338,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 965,
+          "x": 9.312500000000007,
+          "y": 9.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 967,
+          "x": 4.5,
+          "y": 6.195833333333334,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 2400->2500"
+      ]
+    },
+    {
+      "i": 2511,
+      "t": 125550,
+      "screen": "playing",
+      "level": 2,
+      "en": 4,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2800,
+          "lives": 2,
+          "out": false,
+          "tank": {
+            "x": 3,
+            "y": 6.563,
+            "dir": "left",
+            "shield": 0,
+            "fp": 1,
+            "maxB": 2
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "2",
+        "p2s": "2800",
+        "en": "4",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 2 得分 2800",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 984,
+          "x": 6.5,
+          "y": 8.30000000000001,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 986,
+          "x": 0.5,
+          "y": 11.214166666666634,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 990,
+          "x": 3.5,
+          "y": 5.379166666666666,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 991,
+          "x": 2.783333333333333,
+          "y": 7,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-score 2500->2800"
+      ]
+    },
+    {
+      "i": 2634,
+      "t": 131700,
+      "screen": "playing",
+      "level": 2,
+      "en": 4,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2800,
+          "lives": 1,
+          "out": false,
+          "tank": {
+            "x": 8.063,
+            "y": 12.063,
+            "dir": "up",
+            "shield": 0,
+            "fp": 0,
+            "maxB": 1
+          }
+        }
+      ],
+      "bullets": [
+        2,
+        2
+      ],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "1",
+        "p2s": "2800",
+        "en": "4",
+        "p1out": true,
+        "p2out": false,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 1 得分 2800",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 1048,
+          "x": 3.5,
+          "y": 0.8291666666666639,
+          "owner": "player",
+          "ownerSlot": 2
+        },
+        {
+          "id": 1050,
+          "x": 9.145833333333359,
+          "y": 0.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 1051,
+          "x": 3.5,
+          "y": 3.4291666666666654,
+          "owner": "player",
+          "ownerSlot": 2
+        }
+      ],
+      "ev": [
+        "P2-life 2->1"
+      ],
+      "shot": "duo-oneout-run/021-P2-life.png"
+    },
+    {
+      "i": 2650,
+      "t": 132500,
+      "screen": "playing",
+      "level": 2,
+      "en": 4,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2800,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "0",
+        "p2s": "2800",
+        "en": "4",
+        "p1out": true,
+        "p2out": true,
+        "p1txt": "1P 生命 0 得分 0 出局",
+        "p2txt": "2P 生命 0 得分 2800 出局",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 1050,
+          "x": 2.2458333333333558,
+          "y": 0.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 1054,
+          "x": 11.48749999999997,
+          "y": 4.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "probe": {
+        "slot": 2,
+        "keys": [
+          "ArrowUp",
+          "Enter"
+        ],
+        "before": {
+          "tank": null,
+          "lives": 0,
+          "bullets": 0,
+          "screen": "playing"
+        },
+        "after300ms": {
+          "tank": null,
+          "lives": 0,
+          "out": true,
+          "bullets": 0,
+          "screen": "playing",
+          "input": {
+            "direction": null,
+            "fire": false,
+            "lastResponseMs": 3
+          }
+        }
+      },
+      "probeShot": "duo-oneout-run/022-P2-out-probe.png",
+      "ev": [
+        "P2-life 1->0",
+        "P2-out",
+        "P2-hitbyEnemy shield=0 lives1->0 other0->0"
+      ],
+      "shot": "duo-oneout-run/023-P2-life+P2-out+P2-hitbyEnemy.png"
+    },
+    {
+      "i": 2668,
+      "t": 133400,
+      "screen": "gameOver",
+      "level": 2,
+      "en": 4,
+      "base": false,
+      "p": [
+        {
+          "slot": 1,
+          "score": 0,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        },
+        {
+          "slot": 2,
+          "score": 2800,
+          "lives": 0,
+          "out": true,
+          "tank": null
+        }
+      ],
+      "bullets": [],
+      "hud": {
+        "level": "2",
+        "p1l": "0",
+        "p1s": "0",
+        "p2l": "0",
+        "p2s": "2800",
+        "en": "4",
+        "p1out": true,
+        "p2out": true,
+        "p1txt": "",
+        "p2txt": "",
+        "hint": {
+          "text": "",
+          "hidden": false,
+          "vis": "visible",
+          "op": "1"
+        },
+        "note": {
+          "text": "1P 生命已用完，本关由 2P 继续",
+          "hidden": false
+        }
+      },
+      "eb": [
+        {
+          "id": 1050,
+          "x": 2.2458333333333558,
+          "y": 0.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        },
+        {
+          "id": 1054,
+          "x": 11.48749999999997,
+          "y": 4.5,
+          "owner": "enemy",
+          "ownerSlot": null
+        }
+      ],
+      "ev": [
+        "screen playing->gameOver L2"
+      ],
+      "shot": "duo-oneout-run/024-screen.png",
+      "endShot": "duo-oneout-run/025-end-gameOver.png"
+    }
+  ]
+}

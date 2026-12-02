@@ -1,6 +1,7 @@
 import { CONFIG } from './config';
 import { blocksTank, boxHits } from './map';
-import type { Dir, EnemyType, GameState, PlayerTank, Tank } from './types';
+import { playerTanks, spawnOf } from './players';
+import type { Dir, EnemyType, GameState, PlayerSlotId, PlayerTank, Tank } from './types';
 
 const S = CONFIG.tankSize;
 const U = CONFIG.unitsPerTile;
@@ -18,13 +19,16 @@ export function isHorizontal(dir: Dir): boolean {
   return dir === 'left' || dir === 'right';
 }
 
-export function createPlayer(id: number): PlayerTank {
+/** A player tank on its own spawn point (1P: row 12 col 4, 2P: row 12 col 8), facing up with base firepower. */
+export function createPlayer(id: number, slot: PlayerSlotId = 1): PlayerTank {
+  const spawn = spawnOf(slot);
   return {
     id,
     side: 'player',
     type: 'player',
-    x: CONFIG.playerSpawn.col + MARGIN,
-    y: CONFIG.playerSpawn.row + MARGIN,
+    slot,
+    x: spawn.col + MARGIN,
+    y: spawn.row + MARGIN,
     dir: 'up',
     moving: false,
     hp: 1,
@@ -71,7 +75,8 @@ export function tankBlocked(state: GameState, tank: Tank, x: number, y: number):
   if (x < -EPS || y < -EPS || x + S > CONFIG.cols + EPS || y + S > CONFIG.rows + EPS) return true;
   if (boxHits(state.map, x, y, S, S, blocksTank)) return true;
   if (overlaps(x, y, S, S, state.base.x, state.base.y, 1, 1)) return true;
-  const others: Tank[] = state.player && state.player !== tank ? [state.player, ...state.enemies] : state.enemies;
+  // Player tanks block each other like any other tank (FR-010).
+  const others: Tank[] = [...playerTanks(state), ...state.enemies];
   for (const o of others) {
     if (o === tank) continue;
     if (overlaps(x, y, S, S, o.x, o.y, S, S)) return true;

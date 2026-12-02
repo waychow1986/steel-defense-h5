@@ -8,7 +8,7 @@ test.describe('AC-1 / AC-3 title and how-to', () => {
     await expect(page.getByRole('heading', { level: 1, name: '钢铁防线' })).toBeVisible();
     const start = page.getByRole('dialog', { name: '开始画面' });
     await expect(start).toBeVisible();
-    await expect(start.getByRole('button', { name: '开始游戏' })).toBeVisible();
+    await expect(start.getByRole('button', { name: '单人游戏' })).toBeVisible();
     await expect(start.getByText('钢铁防线', { exact: true })).toBeVisible();
     const howTo = page.getByRole('region', { name: '怎么玩' });
     await expect(howTo).toBeVisible();
@@ -17,7 +17,7 @@ test.describe('AC-1 / AC-3 title and how-to', () => {
     for (const part of ['方向键', 'W', 'A', 'S', 'D', '空格', '开火', '消灭', '敌方坦克', '指挥所', '静音', '可能听不到音效']) {
       expect(text).toContain(part);
     }
-    await expect(page.getByRole('status', { name: '历史最高分' })).toHaveText(/^\d+$/);
+    await expect(page.getByRole('status', { name: '单人历史最高分', exact: true })).toHaveText(/^\d+$/);
     await expect(page.getByRole('button', { name: '静音' })).toHaveAttribute('aria-pressed', 'false');
     const all = await page.locator('body').innerText();
     for (const banned of ['坦克大战', 'Battle City', 'Tank 1990', '坦克1990', '坦克世界', 'World of Tanks', '90坦克', 'Tank Force', 'Tank Battalion']) {
@@ -147,7 +147,7 @@ test.describe('AC-4 keyboard', () => {
     await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
     await page.keyboard.press('ArrowUp');
     await page.keyboard.press('Space');
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     await page.clock.runFor(100);
     const intro = page.getByRole('dialog', { name: '关卡开场' });
     await expect(intro).toContainText('第 1 关');
@@ -177,7 +177,7 @@ test('dev-only harness mounts the app at a chosen start level', async ({ page })
   await page.clock.install({ time: new Date('2026-01-01T00:00:00Z') });
   await page.goto('/tests/integration/harness/index.html?seed=7&startLevel=3');
   await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
-  await page.getByRole('button', { name: '开始游戏' }).click();
+  await page.getByRole('button', { name: '单人游戏' }).click();
   await page.clock.runFor(100);
   await expect(page.getByRole('dialog', { name: '关卡开场' })).toContainText('第 3 关');
   const s = await snap(page);
