@@ -49,7 +49,7 @@ test.describe('IT-08 screen transitions (AC-18, AC-23)', () => {
     await page.clock.install({ time: new Date('2026-01-01T00:00:00Z') });
     await page.goto('/?seed=1');
     await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     expect((await snap(page)).transitioning).toBe(true);
     const seenT = await watchSwitch(page, '开始画面', '关卡开场', 400);
     expect(seenT.from.has('leaving')).toBe(true);
@@ -61,7 +61,7 @@ test.describe('IT-08 screen transitions (AC-18, AC-23)', () => {
     await page.clock.install({ time: new Date('2026-01-01T00:00:00Z') });
     await page.goto('/?seed=1');
     await page.clock.pauseAt(new Date('2026-01-01T00:00:10Z'));
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     // Overlays settle by ~370ms; the 450ms curtain is still running.
     await page.clock.runFor(415);
     const s = await snap(page);

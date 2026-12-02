@@ -5,6 +5,9 @@ import { castShadow, litDisc, litRect, polygon, rotPoint, rotRect, type DrawOpti
 
 export type PaletteKey = keyof typeof PALETTE;
 
+/** What a tank sprite is drawn as: a tank type, or `player2`, the 1P shape in 2P colours (TD-203). */
+export type SpriteKind = TankType | 'player2';
+
 /**
  * Declarative tank recipe (TD-003/TD-004). Sizes are fractions of the tank side, given for an
  * up-facing tank centred on 0,0. Every type differs in main colour and in silhouette
@@ -86,6 +89,13 @@ export const TANK_STYLES: Readonly<Record<TankType, TankStyle>> = {
   },
 };
 
+/** 2P: the player tank shape in purple (FR-009). */
+export const PLAYER2_STYLE: Readonly<TankStyle> = { ...TANK_STYLES.player, body: 'player2', light: 'player2Light', dark: 'player2Dark' };
+
+export function styleFor(kind: SpriteKind): TankStyle {
+  return kind === 'player2' ? PLAYER2_STYLE : TANK_STYLES[kind];
+}
+
 const S = CONFIG.tankSize;
 const TURRET_Y = 0.04;
 const LINKS = 4;
@@ -93,9 +103,9 @@ const LINKS = 4;
 /** Extra room around the tank square in a tank sprite (barrel reach, shadow, soft edge), tiles. */
 export const TANK_PAD = 0.3;
 
-export function tankShading(type: TankType, hit: boolean): Shading {
+export function tankShading(type: SpriteKind, hit: boolean): Shading {
   if (hit) return { body: PALETTE.hitBody, light: PALETTE.hitLight, dark: PALETTE.hitDark };
-  const st = TANK_STYLES[type];
+  const st = styleFor(type);
   return { body: PALETTE[st.body], light: PALETTE[st.light], dark: PALETTE[st.dark] };
 }
 
@@ -122,8 +132,8 @@ function footprintRect(st: TankStyle): Rect {
 }
 
 /** Treads (with the moving link phase), hull and type feature; the shadow covers the whole tank. */
-export function drawTankHull(ctx: CanvasRenderingContext2D, type: TankType, dir: Dir, phase: number, hit: boolean, opts: DrawOptions): void {
-  const st = TANK_STYLES[type];
+export function drawTankHull(ctx: CanvasRenderingContext2D, type: SpriteKind, dir: Dir, phase: number, hit: boolean, opts: DrawOptions): void {
+  const st = styleFor(type);
   const c = tankShading(type, hit);
   const treads = treadRects(st).map((r) => rotRect(dir, r));
   const barrel = rotRect(dir, barrelRect(st));
@@ -159,11 +169,11 @@ export function drawTankHull(ctx: CanvasRenderingContext2D, type: TankType, dir:
 }
 
 /** The barrel alone, so it can slide back on recoil (FR-034). */
-export function drawTankBarrel(ctx: CanvasRenderingContext2D, type: TankType, dir: Dir, hit: boolean): void {
-  litRect(ctx, rotRect(dir, barrelRect(TANK_STYLES[type])), tankShading(type, hit));
+export function drawTankBarrel(ctx: CanvasRenderingContext2D, type: SpriteKind, dir: Dir, hit: boolean): void {
+  litRect(ctx, rotRect(dir, barrelRect(styleFor(type))), tankShading(type, hit));
 }
 
-export function drawTankTurret(ctx: CanvasRenderingContext2D, type: TankType, dir: Dir, hit: boolean): void {
+export function drawTankTurret(ctx: CanvasRenderingContext2D, type: SpriteKind, dir: Dir, hit: boolean): void {
   const [x, y] = rotPoint(dir, 0, TURRET_Y);
-  litDisc(ctx, x, y, TANK_STYLES[type].turret * S, tankShading(type, hit));
+  litDisc(ctx, x, y, styleFor(type).turret * S, tankShading(type, hit));
 }

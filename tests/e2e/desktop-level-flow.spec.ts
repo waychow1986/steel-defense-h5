@@ -4,7 +4,7 @@ import { openGame, passIntro, snap } from './helpers';
 test.describe('E2E desktop level flow (AC-2, AC-4, AC-18)', () => {
   test('start → curtain intro → playing; keyboard moves and fires; HUD and side how-to visible', async ({ page }) => {
     await openGame(page);
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     expect((await snap(page)).transitioning).toBe(true);
     await passIntro(page);
     expect((await snap(page)).transitioning).toBe(false);

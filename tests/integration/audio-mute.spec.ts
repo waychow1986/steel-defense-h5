@@ -58,7 +58,7 @@ test.describe('IT-02 audio unlock and mute (AC-20, AC-21)', () => {
     expect(idle.audio.muted).toBe(false);
     expect(idle.audio.masterGain).toBe(1);
 
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     await expect.poll(async () => (await snap(page)).audio.state).toBe('running');
     const on = await snap(page);
     expect(on.audio).toMatchObject({ muted: false, masterGain: 1, musicPlaying: true });
@@ -129,7 +129,7 @@ test.describe('IT-02 audio resumes on in-game gestures (TD-007, AC-21)', () => {
   test('desktop: a suspended context resumes on the next key press and on the mute button', async ({ page }) => {
     await page.addInitScript(trackAudioContexts);
     await page.goto('/?seed=1');
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     await expect.poll(async () => (await snap(page)).audio.state).toBe('running');
 
     await suspendAudio(page);

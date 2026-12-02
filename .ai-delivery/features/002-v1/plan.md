@@ -34,7 +34,7 @@
    - 新增 `GameMode = 'single' | 'duo'`；
    - 新增 `PlayerSlotState { slot: 2; tank: PlayerTank | null; score: number; lives: number }`；
    - `GameState` 加 `mode: GameMode` 与 `p2: PlayerSlotState | null`；
-   - `GameEvent` 的 `pickup`、`lifeLost`、`scoreChanged` 加可选 `slot?: 1 | 2`（模拟层总是填写；`scoreChanged.score` 是这名玩家的得分）。
+   - `GameEvent` 的 `pickup`、`lifeLost`、`scoreChanged` 加可选 `slot?: 1 | 2`（模拟层只在双人模式填写，单人模式的事件与交付前逐字相同，现有单元测试按值比较事件；`scoreChanged.score` 是这名玩家的得分）。（实现时调整，见实现报告）
 3. 新增 `src/game/players.ts`：
    - `playerSlots(state)`：单人返回 `[1P]`，双人返回 `[1P, 2P]`；1P 视图用 getter/setter 读写 `state.player/score/lives`，2P 视图就是 `state.p2`；
    - `slotView(state, slot)`；

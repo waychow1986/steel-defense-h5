@@ -4,7 +4,7 @@ import { openGame, passIntro, snap } from './helpers';
 test.describe('E2E failure and return (AC-8, AC-18)', () => {
   test('own shot destroys the base → failure screen → back to start → can play again', async ({ page }) => {
     await openGame(page);
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     await passIntro(page);
 
     // Spawn sits two tiles left of the base behind one brick: face right and shoot.
@@ -28,7 +28,7 @@ test.describe('E2E failure and return (AC-8, AC-18)', () => {
     await expect(failed).toBeHidden();
     await expect(page.getByRole('dialog', { name: '开始画面' })).toBeVisible();
 
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     await passIntro(page);
     const s = await snap(page);
     expect(s.level).toBe(1);

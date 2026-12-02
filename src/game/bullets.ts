@@ -1,5 +1,6 @@
 import { CONFIG } from './config';
 import { cellAt, setCell, unitSpan } from './map';
+import { allOut, playerTanks, slotView, withSlot } from './players';
 import { dropPowerUp } from './powerups';
 import { DIR_VEC, tankCenter } from './tanks';
 import {
@@ -33,6 +34,7 @@ export function fireBullet(state: GameState, tank: Tank, maxBullets: number, spe
     dir: tank.dir,
     speed,
   };
+  if (tank.side === 'player') bullet.ownerSlot = (tank as PlayerTank).slot;
   state.bullets.push(bullet);
   return bullet;
 }
@@ -91,7 +93,8 @@ export function loseGame(state: GameState, events: GameEvent[]): void {
   events.push({ type: 'gameOver' });
 }
 
-function damageEnemy(state: GameState, t: Tank, events: GameEvent[]): void {
+/** The kill scores for the player who fired the bullet (FR-020), even if that player's tank is gone by now. */
+function damageEnemy(state: GameState, t: Tank, b: Bullet, events: GameEvent[]): void {
   const c = tankCenter(t);
   t.hp -= 1;
   if (t.hp > 0) {
@@ -102,11 +105,15 @@ function damageEnemy(state: GameState, t: Tank, events: GameEvent[]): void {
   events.push({ type: 'explode', target: 'tank', x: c.x, y: c.y });
   dropPowerUp(state, t);
   state.enemiesRemaining = Math.max(0, state.enemiesRemaining - 1);
-  state.score += CONFIG.enemyScore[t.type as EnemyType];
-  events.push({ type: 'scoreChanged', score: state.score });
+  const shooter = slotView(state, b.ownerSlot === 2 && state.p2 ? 2 : 1);
+  shooter.score += CONFIG.enemyScore[t.type as EnemyType];
+  events.push(withSlot(state, { type: 'scoreChanged', score: shooter.score }, shooter.slot));
 }
 
-/** Enemy bullet on the player: a shield absorbs it, otherwise one life is lost (respawn happens in the step). */
+/**
+ * Enemy bullet on a player: a shield absorbs it, otherwise only that player loses one life (respawn happens in
+ * the step). The game is lost once no player has a life left (FR-013, FR-016).
+ */
 function damagePlayer(state: GameState, p: PlayerTank, events: GameEvent[]): void {
   const c = tankCenter(p);
   if (p.shieldMs > 0) {
@@ -114,22 +121,29 @@ function damagePlayer(state: GameState, p: PlayerTank, events: GameEvent[]): voi
     return;
   }
   events.push({ type: 'explode', target: 'tank', x: c.x, y: c.y });
-  state.player = null;
-  state.lives = Math.max(0, state.lives - 1);
-  events.push({ type: 'lifeLost', lives: state.lives });
-  if (state.lives === 0) loseGame(state, events);
+  const seat = slotView(state, p.slot);
+  seat.tank = null;
+  seat.lives = Math.max(0, seat.lives - 1);
+  events.push(withSlot(state, { type: 'lifeLost', lives: seat.lives }, seat.slot));
+  if (allOut(state)) loseGame(state, events);
 }
 
-/** Player bullets hit enemies; enemy bullets hit only the player (A-6). */
+/**
+ * Player bullets hit enemies; a player bullet reaching the teammate's tank just vanishes (no friendly fire, FR-014).
+ * Enemy bullets hit only player tanks (A-6), 1P checked first.
+ */
 function hitTank(state: GameState, b: Bullet, events: GameEvent[]): boolean {
   if (b.owner === 'player') {
     const t = state.enemies.find((e) => hitsTank(b, e));
-    if (!t) return false;
-    damageEnemy(state, t, events);
-    return true;
+    if (t) {
+      damageEnemy(state, t, b, events);
+      return true;
+    }
+    const shooter = b.ownerSlot ?? 1;
+    return playerTanks(state).some((p) => p.slot !== shooter && hitsTank(b, p));
   }
-  const p = state.player;
-  if (!p || !hitsTank(b, p)) return false;
+  const p = playerTanks(state).find((x) => hitsTank(b, x));
+  if (!p) return false;
   damagePlayer(state, p, events);
   return true;
 }

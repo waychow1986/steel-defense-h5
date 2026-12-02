@@ -1,9 +1,9 @@
 import { CONFIG } from '../../game/config';
-import type { Dir, PowerUpType, TankType } from '../../game/types';
+import type { Dir, PowerUpType } from '../../game/types';
 import type { DrawOptions } from './art';
-import { DIRS, POWER_UP_TYPES, TANK_TYPES } from './index';
+import { DIRS, POWER_UP_TYPES, SPRITE_KINDS } from './index';
 import { drawBase, drawBullet, drawMuzzle, drawPowerUp, MUZZLE_FRAMES } from './items';
-import { drawTankBarrel, drawTankHull, drawTankTurret, TANK_PAD } from './tank';
+import { drawTankBarrel, drawTankHull, drawTankTurret, TANK_PAD, type SpriteKind } from './tank';
 
 /** A pre-rendered sprite: draw at (anchor − origin) with `size` tiles per side. */
 export interface Sprite {
@@ -37,7 +37,7 @@ export class SpriteCache {
     this.sprites.clear();
     if (tilePx <= 0) return;
     const opts: DrawOptions = { tilePx, shadowBlur };
-    for (const type of TANK_TYPES) {
+    for (const type of SPRITE_KINDS) {
       for (const dir of DIRS) {
         for (const hit of [false, true]) {
           for (let phase = 0; phase < CONFIG.treadPhases; phase++) {
@@ -74,15 +74,15 @@ export class SpriteCache {
     return this.sprites.get(key);
   }
 
-  hull(type: TankType, dir: Dir, phase: number, hit: boolean): Sprite | undefined {
+  hull(type: SpriteKind, dir: Dir, phase: number, hit: boolean): Sprite | undefined {
     return this.get(`hull:${type}:${dir}:${phase % CONFIG.treadPhases}:${hit}`);
   }
 
-  barrel(type: TankType, dir: Dir, hit: boolean): Sprite | undefined {
+  barrel(type: SpriteKind, dir: Dir, hit: boolean): Sprite | undefined {
     return this.get(`barrel:${type}:${dir}:${hit}`);
   }
 
-  turret(type: TankType, dir: Dir, hit: boolean): Sprite | undefined {
+  turret(type: SpriteKind, dir: Dir, hit: boolean): Sprite | undefined {
     return this.get(`turret:${type}:${dir}:${hit}`);
   }
 

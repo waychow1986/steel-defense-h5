@@ -38,6 +38,10 @@ export const PALETTE = {
   player: '#e2b93b',
   playerLight: '#f6d873',
   playerDark: '#8f6d12',
+  /** 2P (duo mode): purple, clear of 1P gold and all three enemy colours (FR-009). */
+  player2: '#a57be8',
+  player2Light: '#cdb2f6',
+  player2Dark: '#5a3a94',
   enemyNormal: '#8a9a7b',
   enemyNormalLight: '#b4c3a4',
   enemyNormalDark: '#4d5a42',
@@ -69,6 +73,10 @@ export const PALETTE = {
   smoke: '#6b6b6b',
   smokeLight: '#8e8e8e',
   pickupRing: 'rgba(255, 213, 74, 0.9)',
+
+  /** “出局” tag and the out-player note on the level intro card (duo mode). */
+  outTag: '#ff9a8a',
+  introNote: '#ffb4a8',
 } as const;
 
 const CSS_VARS: Record<string, keyof typeof PALETTE> = {
@@ -86,6 +94,11 @@ const CSS_VARS: Record<string, keyof typeof PALETTE> = {
   '--c-overlay': 'overlay',
   '--c-ground': 'ground',
   '--c-shadow': 'shadow',
+  '--c-outline': 'outline',
+  '--c-p1': 'player',
+  '--c-p2': 'player2',
+  '--c-out': 'outTag',
+  '--c-intro-note': 'introNote',
 };
 
 export function applyCssPalette(root: HTMLElement): void {

@@ -40,7 +40,7 @@ test.describe('AC-8 / AC-13 base hit ends the game', () => {
     await dialog.getByRole('button', { name: '返回开始画面' }).click();
     await page.clock.runFor(600);
     expect((await snap(page)).screen).toBe('start');
-    await expect(page.getByRole('button', { name: '开始游戏' })).toBeVisible();
+    await expect(page.getByRole('button', { name: '单人游戏' })).toBeVisible();
   });
 
   test('HUD shows level, score, lives and enemies remaining while playing', async ({ page }) => {

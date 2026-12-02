@@ -13,7 +13,7 @@ type Probe = 'dir:up' | 'dir:down' | 'dir:left' | 'dir:right' | 'shot';
 
 async function startRealTime(page: Page): Promise<void> {
   await page.goto('/?seed=1');
-  await page.getByRole('button', { name: '开始游戏' }).click();
+  await page.getByRole('button', { name: /^(单人游戏|开始游戏)$/ }).click();
   await expect.poll(async () => (await snap(page)).screen, { timeout: 10_000 }).toBe('playing');
 }
 

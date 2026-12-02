@@ -9,7 +9,7 @@ test.describe('E2E mute (AC-20, AC-19)', () => {
     await expect(muteBtn).toHaveAttribute('aria-pressed', 'false');
     expect((await snap(page)).audio).toMatchObject({ muted: false, masterGain: 1 });
 
-    await page.getByRole('button', { name: '开始游戏' }).click();
+    await page.getByRole('button', { name: '单人游戏' }).click();
     await passIntro(page);
     expect((await snap(page)).audio).toMatchObject({ state: 'running', musicPlaying: true, masterGain: 1 });
 

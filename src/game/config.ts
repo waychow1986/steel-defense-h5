@@ -37,6 +37,8 @@ export const CONFIG = {
   powerUpHintMs: 1500,
 
   playerSpawn: { col: 4, row: 12 },
+  /** Duo mode (FR-006): 2P spawns mirrored across the command post. */
+  player2Spawn: { col: 8, row: 12 },
   baseTile: { col: 6, row: 12 },
   startLives: 3,
 
@@ -86,4 +88,6 @@ export const CONFIG = {
 
   maxDpr: 2,
   highScoreKey: 'steel-defense.highScore.v1',
+  /** Duo mode high score (two-player total), stored apart from the single-player record (TD-207). */
+  duoHighScoreKey: 'steel-defense.duoHighScore.v1',
 } as const;

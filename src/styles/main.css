@@ -21,10 +21,31 @@ body {
   display: none !important;
 }
 
+/* Device (TD-204): phones are the devices that show the touch controls, i.e. (pointer: coarse). */
+/* Equivalent to `not (pointer: coarse)`, written so that older browsers understand it too. */
+@media (pointer: fine), (pointer: none) {
+  .only-touch {
+    display: none !important;
+  }
+}
+
+@media (pointer: coarse) {
+  .only-desktop {
+    display: none !important;
+  }
+}
+
+/* Mode of the game in progress (TD-205): #app[data-mode] is single or duo. */
+.app:not([data-mode='duo']) .only-duo,
+.app[data-mode='duo'] .only-single {
+  display: none !important;
+}
+
 .app {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: 44px 40px minmax(0, 1fr);
+  /* The HUD row may grow when the duo HUD wraps on a narrow window (FR-021); one line stays 40px. */
+  grid-template-rows: 44px minmax(40px, auto) minmax(0, 1fr);
   grid-template-areas: 'header' 'hud' 'stage';
   height: 100vh;
   height: 100dvh;
@@ -110,6 +131,62 @@ body {
   color: var(--c-text-dim, #a9a493);
 }
 
+.app[data-mode='duo'] .hud {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 4px;
+  padding: 4px 8px;
+}
+
+/* Duo HUD: one framed group per player, framed in the player's tank colour (LF-004). */
+.hud-player {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--c-panel-edge, #2c353e);
+  white-space: nowrap;
+}
+
+.hud-player.p1 {
+  border-color: var(--c-p1, #e2b93b);
+}
+
+.hud-player.p2 {
+  border-color: var(--c-p2, #a57be8);
+}
+
+/* A player who is out keeps the slot, dimmed with a dashed frame (FR-022, LF-005). */
+.hud-player.is-out {
+  opacity: 0.6;
+  border-style: dashed;
+}
+
+.out-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-out, #ff9a8a);
+}
+
+.p-chip {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 0 6px;
+  border-radius: 4px;
+  color: var(--c-outline, #14181c);
+}
+
+.p-chip.p1 {
+  background: var(--c-p1, #e2b93b);
+}
+
+.p-chip.p2 {
+  background: var(--c-p2, #a57be8);
+}
+
 .hud output {
   font-variant-numeric: tabular-nums;
   font-weight: 700;
@@ -188,6 +265,58 @@ body {
   color: var(--c-accent, #f2b632);
 }
 
+.overlay-card .sub {
+  color: var(--c-text-dim, #a9a493);
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+/* Level intro: the out-player note (FR-025, LF-007). */
+.intro-note {
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--c-intro-note, #ffb4a8);
+}
+
+/* Duo end screens: score rows with right-aligned figures that never wrap (LF-009). */
+.score-table {
+  margin: 8px auto 10px;
+  border-collapse: collapse;
+  font-size: 16px;
+  min-width: 260px;
+}
+
+.score-table th,
+.score-table td {
+  padding: 4px 12px;
+  border-bottom: 1px solid var(--c-panel-edge, #2c353e);
+  white-space: nowrap;
+}
+
+.score-table th {
+  text-align: left;
+  font-weight: 400;
+  color: var(--c-text-dim, #a9a493);
+}
+
+.score-table td {
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-table tr.total th,
+.score-table tr.total td {
+  color: var(--c-accent, #f2b632);
+  font-size: 18px;
+  border-bottom: 0;
+}
+
+.overlay-card output {
+  font-variant-numeric: tabular-nums;
+}
+
 /* The start screen is a scrollable panel under the header covering the rest. */
 .overlay-start {
   position: fixed;
@@ -233,6 +362,69 @@ body {
   margin: 8px 0 0;
 }
 
+/* Desktop start screen: the two mode buttons side by side, stacked on narrow windows (LF-001). */
+.mode-select {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 16px 0 8px;
+}
+
+.start-card .mode-select .primary-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  min-width: 150px;
+  line-height: 1.25;
+}
+
+.mode-btn small {
+  font-size: 12px;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.primary-btn.secondary {
+  background: var(--c-button, #2a333c);
+  color: var(--c-text, #e8e4d8);
+  border: 2px solid var(--c-accent, #f2b632);
+}
+
+.high-scores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 24px;
+  margin: 8px 0 0;
+}
+
+.high-scores p {
+  margin: 0;
+}
+
+.how-to .duo-keys {
+  list-style: none;
+  padding-left: 0;
+  margin: 2px 0 4px;
+}
+
+.key {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 5px;
+  margin: 0 1px;
+  border: 1px solid var(--c-panel-edge, #2c353e);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--c-button, #2a333c);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .how-to h2 {
   margin: 0 0 8px;
   font-size: 18px;
@@ -276,7 +468,7 @@ body {
 
 @media (pointer: coarse) {
   .app {
-    grid-template-rows: 44px 40px minmax(0, 1fr) minmax(150px, auto);
+    grid-template-rows: 44px minmax(40px, auto) minmax(0, 1fr) minmax(150px, auto);
     grid-template-areas: 'header' 'hud' 'stage' 'controls';
   }
 
