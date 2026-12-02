@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "system-current",
+  "result": "done",
+  "summary": "按分支代码把系统现状更新为双人模式发布后的样子：模式与按键映射、2P 座位与出生点、队友不误伤、得分与道具归属、双人状态栏与结束画面、双人最高分存储键、诊断快照新字段、2P 紫色精灵、新增测试与测试页捷径，每条注明出处。",
+  "asks": [],
+  "outputs": [".ai-delivery/system-current.md"]
+}
